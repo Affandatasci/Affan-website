@@ -225,7 +225,16 @@ a.nx-btn[href*="youtube.com"] { background: #E62117; border-color: #E62117; colo
 a.nx-btn[href*="youtube.com"]:hover { background: #C4150C; border-color: #C4150C; color: #FFFFFF; }
 
 /* page 2: demo buttons, test results, reviews */
-.nx-p2 { padding: 64px 0 0; }
+/* page 2 is its own colour band (paper) with a heading, and page 1 ends with an orange line */
+.nx-hero { border-bottom: 3px solid var(--nx-hot); }
+.nx-p2 { padding: 64px 0 72px; }
+.nx-p2 .nx-h2 { margin-bottom: 32px; text-wrap: balance; }
+.nx-p2 .nx-proof { border-top-color: var(--nx-line-light); }
+.nx-p2 .nx-proof__label { color: #4F6272; }
+.nx-p2 .nx-stat__n { color: var(--nx-ink); }
+.nx-p2 .nx-stat__t { color: var(--nx-light-text); }
+.nx-p2 .nx-proof__link { color: var(--nx-orange); border-bottom-color: var(--nx-orange); }
+.nx-p2 .nx-proof__link:hover { color: var(--nx-ink); border-bottom-color: var(--nx-ink); }
 .nx-proof { margin-top: 56px; padding: 28px 0 0; border-top: 1px solid var(--nx-line-dark); }
 .nx-rev { padding-top: 64px; }
 .nx-rev__in { padding-top: 56px; border-top: 1px solid var(--nx-line-dark); }
@@ -523,7 +532,7 @@ html body #chat-head small { font-size: 13px; }
         <p class="nx-sub">Stop losing paid leads to missed calls and texts. I create 24/7 systems that answer, book, and log each inquiry in your voice.</p>
         <p class="nx-role">Not a basic chatbot</p>
         <div class="nx-hbadges">
-          <span class="nx-hbadge nx-hb--green"><i></i><b>ATTACKED</b>(security)</span>
+          <span class="nx-hbadge nx-hb--green"><i></i><b>TESTED</b>(Evaluation)</span>
           <span class="nx-hbadge nx-hb--orange"><i></i><b>ATTACKED</b>(AI security)</span>
           <span class="nx-hbadge nx-hb--cyan"><i></i><b>WATCHED</b>(MLOps)</span>
         </div>
@@ -533,8 +542,9 @@ html body #chat-head small { font-size: 13px; }
   </section>
 
   <!-- ===================== 2. PAGE 2: DEMO BUTTONS, TEST RESULTS, REVIEWS ===================== -->
-  <section class="nx-sec nx-sec--dark nx-p2" id="proof" aria-label="Demo videos and test results">
+  <section class="nx-sec nx-sec--light nx-p2" id="proof" aria-label="Demo videos and test results">
     <div class="nx-wrap">
+      <h2 class="nx-h2">See it work, then check the proof</h2>
       <div class="nx-actions nx-actions--p2">
         <button type="button" class="nx-btn nx-btn--voice" data-open-modal="voice-modal" aria-label="Watch the Automated Call Agent demo video"><span aria-hidden="true">&#9654;</span> Automated Call Agent</button>
         <button type="button" class="nx-btn nx-btn--wa" data-open-modal="wa-modal" aria-label="Watch the WhatsApp Bot demo video"><span aria-hidden="true">&#9654;</span> WhatsApp Bot</button>
@@ -885,7 +895,7 @@ html body #chat-head small { font-size: 13px; }
       var rate = hero && hero.querySelector('.nx-rating');
       if (!hero || !rate) return;
       var p2 = document.getElementById('proof');
-      var X = 3, CAP = 1.5, EXTRA = -8, MIN = 64, last = -1;
+      var X = 1.5, CAP = 0.75, EXTRA = -8, MIN = 64, last = -1;
       var probe = document.createElement('div');
       probe.setAttribute('aria-hidden', 'true');
       probe.style.cssText = 'position:fixed;left:0;top:0;width:0;height:100svh;visibility:hidden;pointer-events:none';
@@ -896,7 +906,7 @@ html body #chat-head small { font-size: 13px; }
         var below = (p2 && parseFloat(getComputedStyle(p2).paddingTop)) || 64;
         var h1 = hero.querySelector('.nx-h1'), was = Math.min(64, Math.max(38.4, window.innerWidth * 0.046));
         var before = Math.max(vh - (r - EXTRA - (parseFloat(getComputedStyle(h1).fontSize) - was) * 3.24), MIN) + below;
-        var pb = Math.round(Math.max(Math.min(X * before, CAP * vh) - below, MIN));
+        var pb = Math.round(Math.max(Math.min(X * before, CAP * vh), MIN));
         if (pb !== last) { last = pb; hero.style.setProperty('--nx-hero-pb', pb + 'px'); }
       }
       gap();
