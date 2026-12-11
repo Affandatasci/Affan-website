@@ -322,8 +322,7 @@ a.nx-btn[href*="youtube.com"]:hover { background: #C4150C; border-color: #C4150C
 .nx-chip { display: inline-flex; align-items: center; padding: 8px 11px; font-family: var(--nx-mono); font-size: 0.875rem; line-height: 1.2; color: var(--nx-sub); border: 1px solid rgba(148, 172, 194, 0.35); border-radius: 4px; }
 
 /* about */
-.nx-about { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 64px; align-items: center; }
-.nx-about__video { display: block; width: 100%; aspect-ratio: 1080 / 1530; object-fit: cover; object-position: center bottom; background: var(--nx-navy); border-radius: 10px; }
+.nx-about { display: grid; grid-template-columns: minmax(0, clamp(420px, 46%, 560px)) minmax(0, 1fr); gap: 56px; align-items: center; }
 .nx-about__cap { margin: 12px 0 0; font-size: 0.9375rem; line-height: 1.4; color: var(--nx-light-text); text-align: center; }
 
 /* contact */
@@ -338,9 +337,25 @@ a.nx-btn[href*="youtube.com"]:hover { background: #C4150C; border-color: #C4150C
 
 /* demo video windows */
 .nx-modal { display: none; position: fixed; inset: 0; z-index: 10000; align-items: center; justify-content: center; padding: 20px; background: rgba(0, 0, 0, 0.82); }
-.nx-modal__box { position: relative; width: 100%; max-width: 860px; }
+.nx-modal__box { position: relative; width: 100%; max-width: 860px; max-width: min(860px, calc(80vh * var(--nx-arn, 1.7778))); }
 .nx-modal__close { position: absolute; top: -46px; right: 0; padding: 6px 12px; font-size: 1.9rem; line-height: 1; color: #FFFFFF; background: none; border: 0; cursor: pointer; }
-.nx-modal video { display: block; width: 100%; max-height: 80vh; border-radius: 10px; background: #000000; }
+/* video window: cover picture, play button and loading spinner (no black screen) */
+.nx-vid { position: relative; width: 100%; overflow: hidden; background: var(--nx-navy); border-radius: 10px; aspect-ratio: var(--nx-arn, 1.7778); }
+.nx-vid video { display: block; width: 100%; height: 100%; object-fit: contain; background: var(--nx-navy); }
+.nx-vid__play { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; width: 100%; margin: 0; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.nx-vid--js .nx-vid__play { display: flex; }
+.nx-vid.is-started .nx-vid__play, .nx-vid.is-loading .nx-vid__play, .nx-vid.is-error .nx-vid__play { display: none; }
+.nx-vid__disc { display: flex; align-items: center; justify-content: center; width: clamp(52px, 13%, 84px); aspect-ratio: 1; border-radius: 50%; background: var(--nx-orange); box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.18), 0 8px 26px rgba(0, 0, 0, 0.45); transition: background 0.15s, transform 0.15s; }
+.nx-vid__disc svg { display: block; width: 42%; height: auto; margin-left: 6%; fill: #FFFFFF; }
+.nx-vid__play:hover .nx-vid__disc { background: var(--nx-hot); transform: scale(1.06); }
+.nx-vid__play:focus-visible { outline: 3px solid var(--nx-hot); outline-offset: -5px; border-radius: 10px; }
+.nx-vid__load { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 0 16px; text-align: center; pointer-events: none; background: rgba(12, 32, 54, 0.45); color: #FFFFFF; font-family: var(--nx-mono); font-size: 0.9375rem; line-height: 1.4; }
+.nx-vid.is-loading .nx-vid__load, .nx-vid.is-error .nx-vid__load { display: flex; }
+.nx-vid__msg { padding: 6px 12px; border-radius: 999px; background: rgba(12, 32, 54, 0.88); }
+.nx-about__media .nx-vid:not(.is-error) .nx-vid__msg { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.nx-spin { width: 46px; height: 46px; border: 4px solid rgba(255, 255, 255, 0.28); border-top-color: var(--nx-hot); border-radius: 50%; animation: nx-spin 0.8s linear infinite; }
+.nx-vid.is-error .nx-spin { display: none; }
+@keyframes nx-spin { to { transform: rotate(360deg); } }
 
 /* old parts that stay: nothing under 13px */
 html body .site-header .brand small, html body .site-footer p { font-size: 13px !important; }
@@ -370,10 +385,10 @@ html body #chat-head small { font-size: 13px; }
   .nx-feature { flex-direction: column; gap: 24px; }
   .nx-proof__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .nx-proof__link { grid-column: 1 / -1; justify-self: start; }
+  .nx-about { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .nx-about__media { max-width: 640px; }
 }
 @media (max-width: 900px) {
-  .nx-about { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .nx-about__media { max-width: 340px; }
   .nx-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nx-facts div:nth-child(3) { border-left: 0; }
   .nx-facts div:nth-child(n+3) { border-top: 1px solid var(--nx-line-dark); }
@@ -592,13 +607,17 @@ html body #chat-head small { font-size: 13px; }
     <div class="nx-wrap">
       <div class="nx-about">
         <div class="nx-about__media">
-          <video class="nx-about__video" src="personl_vid.mp4" poster="intro-poster.jpg" controls playsinline preload="none" aria-label="Video of Affan Ahmed Khan"></video>
-          <p class="nx-about__cap">49-second intro. Watch before you message.</p>
+          <div class="nx-vid" style="--nx-arn: 1.7792">
+            <video class="nx-about__video" src="intro-video.mp4" poster="intro-cover.jpg" controls playsinline preload="none" aria-label="Video of Affan Ahmed Khan"></video>
+            <button type="button" class="nx-vid__play" aria-label="Play the 38-second intro video"><span class="nx-vid__disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></button>
+            <div class="nx-vid__load" role="status"><span class="nx-spin" aria-hidden="true"></span><span class="nx-vid__msg">Loading video...</span></div>
+          </div>
+          <p class="nx-about__cap">38-second intro. Watch before you message.</p>
         </div>
         <div class="nx-about__body">
           <h2 class="nx-h2">Who builds it</h2>
-          <p class="nx-lead">I&rsquo;m Affan, an AI Engineer in Karachi. MS in AI (thesis stage), NED University. I build assistants that answer your customers on WhatsApp, the phone and email, then I test them, attack them and watch them like software.</p>
-          <p class="nx-lead">Right now I am going deeper into agentic AI evaluation, red-teaming and CI/CD for AI systems, so every system I hand over comes with proof that it works.</p>
+          <p class="nx-lead">I&rsquo;m Affan, an AI Engineer in Karachi. I hold an MS in AI from NED University. I build assistants that answer your customers on WhatsApp, the phone and email, then I test them, attack them and watch them like software.</p>
+          <p class="nx-lead">I build agentic RAG systems end to end, then secure them (<span style="white-space: nowrap">red-teaming</span>), evaluate them and ship them with MLOps and CI/CD, so every system I hand over comes with proof that it works.</p>
           <a class="nx-btn nx-btn--outline" href="https://www.youtube.com/@Affan_Agentic_AI" target="_blank" rel="noopener">My YouTube channel</a>
         </div>
       </div>
@@ -822,23 +841,61 @@ html body #chat-head small { font-size: 13px; }
 
   <!-- ===================== DEMO VIDEO WINDOWS ===================== -->
   <div id="shopify-modal" class="nx-modal" role="dialog" aria-modal="true" aria-label="Shopify order lookup video">
-    <div class="nx-modal__box"><button type="button" class="nx-modal__close" aria-label="Close video">&times;</button><video controls playsinline preload="none" src="best_shopy_agent.mp4"></video></div>
+    <div class="nx-modal__box" style="--nx-arn: 1.5417"><button type="button" class="nx-modal__close" aria-label="Close video">&times;</button><div class="nx-vid"><video controls playsinline preload="none" poster="demo-shopify.jpg" src="demo-shopify.mp4"></video><div class="nx-vid__load" role="status"><span class="nx-spin" aria-hidden="true"></span><span class="nx-vid__msg">Loading video...</span></div></div></div>
   </div>
   <div id="wa-modal" class="nx-modal" role="dialog" aria-modal="true" aria-label="WhatsApp assistant video">
-    <div class="nx-modal__box"><button type="button" class="nx-modal__close" aria-label="Close video">&times;</button><video controls playsinline preload="none" src="whatsapp-demo.mp4"></video></div>
+    <div class="nx-modal__box" style="--nx-arn: 1.3972"><button type="button" class="nx-modal__close" aria-label="Close video">&times;</button><div class="nx-vid"><video controls playsinline preload="none" poster="demo-whatsapp.jpg" src="demo-whatsapp.mp4"></video><div class="nx-vid__load" role="status"><span class="nx-spin" aria-hidden="true"></span><span class="nx-vid__msg">Loading video...</span></div></div></div>
   </div>
   <div id="voice-modal" class="nx-modal" role="dialog" aria-modal="true" aria-label="Phone receptionist video">
-    <div class="nx-modal__box"><button type="button" class="nx-modal__close" aria-label="Close video">&times;</button><video controls playsinline preload="none" src="Voice_ai.mp4"></video></div>
+    <div class="nx-modal__box" style="--nx-arn: 0.5581"><button type="button" class="nx-modal__close" aria-label="Close video">&times;</button><div class="nx-vid"><video controls playsinline preload="none" poster="demo-voice.jpg" src="demo-voice.mp4"></video><div class="nx-vid__load" role="status"><span class="nx-spin" aria-hidden="true"></span><span class="nx-vid__msg">Loading video...</span></div></div></div>
   </div>
   <script>
     (function () {
       var names = { 'shopify-modal': 'start_project', 'wa-modal': 'whatsapp_demo', 'voice-modal': 'voice_demo' };
+      var saveData = !!(navigator.connection && navigator.connection.saveData);
+
+      function box(v) { return v.closest ? v.closest('.nx-vid') : null; }
+      function setLoading(v, on) {
+        var b = box(v);
+        if (!b) return;
+        if (on) b.classList.remove('is-error');
+        b.classList.toggle('is-loading', on);
+      }
+      /* start fetching a video a little early (the files are small, so this is cheap) */
+      function warm(v) {
+        if (!v || v.__warm || !v.paused || v.readyState > 0) return;
+        v.__warm = true;
+        v.preload = 'auto';
+        try { v.load(); } catch (e) {}
+      }
+      /* the cover picture stays up and a spinner shows until the first picture is ready */
+      function wire(v) {
+        if (v.__wired) return;
+        v.__wired = true;
+        var b = box(v), msg = b && b.querySelector('.nx-vid__msg');
+        v.addEventListener('playing', function () { setLoading(v, false); if (b) b.classList.add('is-started'); });
+        v.addEventListener('waiting', function () { if (!v.paused) setLoading(v, true); });
+        v.addEventListener('error', function () {
+          if (!b) return;
+          b.classList.remove('is-loading');
+          b.classList.add('is-error');
+          if (msg) msg.textContent = 'This video could not load. Please refresh the page.';
+        });
+      }
+      function startPlay(v) {
+        wire(v);
+        v.preload = 'auto';
+        setLoading(v, true);
+        var p = v.play();
+        if (p && p.catch) p.catch(function () { setLoading(v, false); });
+      }
+
       function openModal(id) {
         var m = document.getElementById(id);
         if (!m) return;
         m.style.display = 'flex';
         var v = m.querySelector('video');
-        if (v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        if (v) startPlay(v);
         if (window.gtag) { try { gtag('event', 'cta_click', { button: names[id] || id }); } catch (e) {} }
       }
       function closeModal(m) {
@@ -857,6 +914,46 @@ html body #chat-head small { font-size: 13px; }
         var all = document.querySelectorAll('.nx-modal');
         for (var i = 0; i < all.length; i++) { if (all[i].style.display === 'flex') closeModal(all[i]); }
       });
+
+      /* extras (if one of these fails, the videos still open and play) */
+      try {
+        /* intro video in the About section: big play button, starts loading when it is near the screen */
+        var aboutBox = document.querySelector('.nx-about__media .nx-vid');
+        var av = aboutBox && aboutBox.querySelector('video');
+        var ab = aboutBox && aboutBox.querySelector('.nx-vid__play');
+        if (av && ab) {
+          wire(av);
+          av.addEventListener('playing', function () { av.controls = true; });
+          ab.addEventListener('click', function () { startPlay(av); });
+          ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) {
+            ab.addEventListener(ev, function () { warm(av); }, { passive: true });
+          });
+          av.controls = false;
+          aboutBox.classList.add('nx-vid--js');
+          if ('IntersectionObserver' in window && !saveData) {
+            var io = new IntersectionObserver(function (list) {
+              if (list[0] && list[0].isIntersecting) { warm(av); io.disconnect(); }
+            }, { rootMargin: '600px 0px' });
+            io.observe(aboutBox);
+          }
+        }
+      } catch (e) {}
+      try {
+        /* demo videos: start fetching as soon as the visitor points at or touches a Watch button */
+        var openers = document.querySelectorAll('[data-open-modal]');
+        for (var i = 0; i < openers.length; i++) {
+          (function (el) {
+            function go() {
+              var m = document.getElementById(el.getAttribute('data-open-modal'));
+              var v = m && m.querySelector('video');
+              if (v) warm(v);
+            }
+            ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) {
+              el.addEventListener(ev, go, { passive: true });
+            });
+          })(openers[i]);
+        }
+      } catch (e) {}
     })();
   </script>
 
