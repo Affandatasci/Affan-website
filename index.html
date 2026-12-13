@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0XQG3HQ46S"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -11,1343 +11,472 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Affan Ahmed Khan  — AI Engineer</title>
-<meta name="description" content="Affan Ahmed Khan  — AI engineer. AI chatbots and a voice assistant that answer your customers on WhatsApp, email, Shopify and phone calls, 24/7.">
+<title>Affan Ahmed Khan | AI assistants for calls, WhatsApp, website chat and email</title>
+<meta name="description" content="AI assistants that answer your calls, WhatsApp, website chat and email around the clock, using only what your business has told it. Tested, attacked and watched. By Affan Ahmed Khan, AI engineer.">
+<meta name="author" content="Affan Ahmed Khan">
+<meta name="theme-color" content="#0C2036">
+<link rel="canonical" href="https://affankhan.net/">
+
 <meta property="og:type" content="website">
-<meta property="og:title" content="Affan Ahmed Khan  — AI Engineer">
-<meta property="og:description" content="AI chatbots for WhatsApp, email and Shopify.">
-<meta property="og:url" content="https://affankhan.net">
-<meta name="twitter:card" content="summary">
-<meta property="og:image" content="https://affankhan.net/og-affan.jpg"> <meta property="og:image:width" content="1200"> <meta property="og:image:height" content="630"> <meta property="og:image:alt" content="Affan Ahmed Khan, AI Engineer">
+<meta property="og:site_name" content="Affan Ahmed Khan">
+<meta property="og:title" content="Affan Ahmed Khan | AI assistants for calls, WhatsApp, website chat and email">
+<meta property="og:description" content="AI assistants that answer your calls, WhatsApp, website chat and email around the clock, using only what your business has told it. Tested, attacked and watched. By Affan Ahmed Khan, AI engineer.">
+<meta property="og:url" content="https://affankhan.net/">
+<meta property="og:image" content="https://affankhan.net/og-affan.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Affan Ahmed Khan, AI engineer: assistants for calls, WhatsApp, website chat and email">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Affan Ahmed Khan | AI assistants for calls, WhatsApp, website chat and email">
+<meta name="twitter:description" content="AI assistants that answer your calls, WhatsApp, website chat and email around the clock, using only what your business has told it. Tested, attacked and watched. By Affan Ahmed Khan, AI engineer.">
+<meta name="twitter:image" content="https://affankhan.net/og-affan.jpg">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caladea:wght@700&amp;family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 
-<link rel="stylesheet" href="style.css">
-
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230C2036'/><circle cx='16' cy='16' r='9' fill='none' stroke='%23C2461F' stroke-width='2'/><line x1='16' y1='3' x2='16' y2='9' stroke='%23E4ECF3' stroke-width='2'/><line x1='16' y1='23' x2='16' y2='29' stroke='%23E4ECF3' stroke-width='2'/></svg>">
-
-<style>
-  /* ============================================================
-     Page-scoped overrides — index.html only. style.css itself is
-     out of scope this round, so anything that needs fixing purely
-     on this page is handled here. This block loads after style.css,
-     so same-specificity rules below win by normal cascade order —
-     no !important needed, and nothing in style.css has to change.
-     ============================================================ */
-
-  /* Hero right-block alignment: the grid was centering hero__visual
-     against hero__copy (which is taller), so the photo floated
-     mid-height instead of lining up with the top of the headline.
-     "start" matches how the case-study hero grids already align.
-     The column ratio is also shifted toward the visual side — the
-     photo is flex:1 (it eats whatever the grid gives that column)
-     and the panel is a fixed 178px, so widening this column feeds
-     entirely into the photo. Tuned for ~1.2x the photo's old size
-     at desktop widths; it scales down proportionally on narrower
-     screens same as before, and mobile still uses its own 260px
-     stacked layout below 760px. */
-   @media (min-width: 761px) { .hero .wrap { grid-template-columns: 1fr; margin-left: 35px; } }
-   @media (max-width: 760px) { .hero .wrap { grid-template-columns: 1fr; margin-left: 0; } }
-  .hero__visual { order: 0; }
-  .hero__photo-wrap { aspect-ratio: 4 / 3; max-width: 480px; flex: 0 0 auto; }
-  .about__photo { width: 100%; max-width: 420px; border-radius: 8px; }
-  /* about overrides moved into inline styles — kept commented for reference */
-  /* .about__intro { font-size: 1.5em !important; } */
-  /* .about__heading { font-size: 2em !important; } */
-    .about__photo-col { display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 12px; height: 100%; padding-left: 40px; }
-  @media (max-width: 760px) { 
-    .about__photo-col { padding-left: 0; height: auto; } 
-    .about .wrap { grid-template-columns: 1fr !important; gap: 24px !important; }
-  }
-  .yt-btn { font-size: 30.5px !important; padding: 19.4px 34.8px !important; }
-  .yt-btn__icon { width: 32.4px !important; height: 32.4px !important; }
-  .cb-btn { height: 31.36px !important; box-sizing: border-box !important; padding: 0 8px !important; display: flex !important; justify-content: center !important; align-items: center !important; text-align: center !important; }  
-  .about__body p { text-align: left !important; }
-  .sheet p { text-align: left !important; }
-  .yt-btn { display: inline-flex !important; align-items: center !important; gap: 8px !important; color: #0C2036 !important; background: #ffffff !important; border: 1px solid rgba(12,32,54,0.25) !important; border-radius: 6px !important; text-decoration: none !important; padding: 14.4px 28.8px !important; font-size: 22.5px !important; }
-  .yt-btn__icon { width: 32.4px !important; height: 32.4px !important; }
-  #chatbots-panel { flex: 0 0 auto; max-width: 480px; }
-
-  /* YouTube button: was stretched to the full row width, read as an
-     oversized bar. Sized to its own content, and left-aligned so it
-     sits directly under the photo instead of centered under the
-     whole row — toned down a step so it stays secondary to the
-     chat card. */
-  .yt-btn {
-    display: inline-flex;
-    align-self: center;
-    width: auto;
-    padding: 8px 16px;
-    font-size: 12.5px;
-    margin-top: -4px;
-  }
-  .yt-btn__icon { width: 18px; height: 18px; }
-
-    /* "My Chatbots" heading, bumped to 1.4x its old 12.5px. */
-    .cb-heading { font-size: 15.75px; color: #22D3EE; letter-spacing: 0.06em; }
-    .hero__name { text-wrap: balance; }
-
-  /* .hero__row { gap: 70px; } */
-
-  /* Readability pass: raising label-tier text that was sitting
-     under 13px. .hero__eyebrow is untouched — it keeps its own
-     15px because it's never inside a .section-head. */
-  .brand { font-size: 22.2px; white-space: nowrap; }
-  .site-nav__list a { font-size: 14.99px; } @media (min-width: 901px) { .site-header .wrap { align-items: last baseline !important; } }
-  .brand small { font-size: 16.25px; display: block !important; }
-    /* .brand small { font-size: 16.25px; display: inline !important; } */
-  .site-nav { margin-left: 95px; }
-    @media (min-width: 901px) { .site-nav { margin-left: 10px; } }
-  .status-pill { font-size: 13px; }
-  .spec-strip__label { font-size: 12.5px; }
-  .section-head .eyebrow { font-size: 13.5px; }
-  .services .eyebrow { font-size: 14px !important; font-family: 'IBM Plex Sans', sans-serif !important; letter-spacing: 0.1em !important; text-transform: uppercase !important; color: #C2461F !important; }
-  .work .eyebrow { font-size: 14px !important; font-family: 'IBM Plex Sans', sans-serif !important; letter-spacing: 0.1em !important; text-transform: uppercase !important; color: #C2461F !important; }
-  .sheet__no { font-size: 16.9px; }
-  .about__eyebrow, .services .section-head .eyebrow, .work .section-head .eyebrow, .skills .section-head .eyebrow { display: none !important; }
-  .sheet h3 { font-size: 1.3em !important; }
-  .project__status { font-size: 12px; }
-  .project__tags span { font-size: 12px; }
-  .skill-group__label { font-size: 13px; }
-  .tag-list span { font-size: 14px; padding: 7px 11px; }
-  .title-block__cell dt { font-size: 11px; }
-  .title-block__cell dd { font-size: 14px; }
-  .site-footer p { font-size: 12.5px; }
-
-  /* Darker "Built & tested" pill — the old green (#22C55E on a
-     pale green wash) sat around 1.9:1 contrast. This reads clearly
-     at roughly 6:1. */
-  .project__status--live {
-    color: #166534;.cb-btn { height: 31.36px !important;
-    background: rgba(22, 101, 52, 0.10);
-    border-color: rgba(22, 101, 52, 0.35);
-  }
-    @media (min-width: 761px) { .site-header .wrap { justify-content: flex-start; gap: 20px; margin-left: 0; } }
-    @media (max-width: 760px) { .site-header .wrap { justify-content: flex-start; gap: 20px; margin-left: 0; } }
-  /* .site-nav { margin-left:299px; } */
-  .hero__copy { text-align: left; }
-  .hero__lede { font-size: 1.3em; text-align: justify !important; }
-  .hero__role { white-space: normal; text-wrap: balance; }
-  .hero__name { width: 700px; max-width: 100%; } @media (min-width: 901px) { .hero__name { margin-top: -36px; } }
-  .hero__role, .hero__lede { width: 700px; max-width: 100%; }
-  .hero__role { max-width: 980px; }
-  @media (min-width: 981px) { .hero__name, .hero__role { text-align: left; text-align-last: auto; } } @media (max-width: 760px) { .hero__lede, .about__body p, .sheet p { text-align: left !important; } }
-  
-</style>
-<style id="nx-style">
-/* ===== NEW PAGE STYLES (7 Dec 2026). One block for the whole new page. =====
-   Colours: navy + paper, one orange accent. Green only for ticks and the WhatsApp button.
-   Old look brought back on request (8 Dec 2026): the three hero badges (green, orange, cyan), the Fiverr rating line, the purple Voice AI button,
-   the orange "Not a basic chatbot" bar and all eight round icons on the right. Page 1 and page 2 start on the same line as the header name.
-   8 Dec 2026 (second round): three demo buttons of the same size (violet, WhatsApp green, orange), the same two buttons in the Phone and Messages cards,
-   more space on page 1, and an empty gap under the rating line that is 5 times the old one (the page script sets --nx-hero-pb).
-   Sizes: no text below 13px. Body 1.125rem, bullets 1.0625rem, buttons 1rem mono, badges 0.8125rem mono. */
-:root {
-  --nx-navy: #0C2036; --nx-navy-3: #0A1B2E; --nx-paper: #F2F4F5; --nx-ink: #0C2036;
-  --nx-dark-text: #C9D6E2; --nx-light-text: #33454F; --nx-sub: #E4ECF3; --nx-steel: #94ACC2;
-  --nx-orange: #C2461F; --nx-orange-dark: #A33A18; --nx-hot: #FF7A47; --nx-pale: #FFB496;
-  --nx-tick-dark: #4ADE80; --nx-tick-light: #1E8E4F; --nx-wa: #25D366; --nx-call: #A78BFA; --nx-chat: #FF7A47; --nx-btn-ink: #04210F;
-  --nx-line-dark: rgba(148, 172, 194, 0.30); --nx-line-light: #D3DADF;
-  --nx-mono: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;
-  --nx-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --nx-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Affan Ahmed Khan",
+  "jobTitle": "AI Engineer",
+  "url": "https://affankhan.net/",
+  "email": "mailto:affan@affankhan.net",
+  "image": "https://affankhan.net/og-affan.jpg",
+  "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+  "alumniOf": [{ "@type": "CollegeOrUniversity", "name": "NED University of Engineering and Technology" }],
+  "knowsAbout": ["AI assistants", "Retrieval-augmented generation", "WhatsApp automation", "Voice agents", "LLM evaluation", "AI security"],
+  "sameAs": [
+    "https://github.com/Affandatasci",
+    "https://www.linkedin.com/in/affan-ahmed-mech22-ai-26-ned/",
+    "https://www.fiverr.com/affan_ahmed144",
+    "https://www.upwork.com/freelancers/~0129cefe25dc1be5de",
+    "https://www.youtube.com/@Affan_Agentic_AI"
+  ]
 }
-.nx-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
-/* The header name starts 99px from the left edge at every width above 760px and 16px at 760px and below (old header rules).
-   Every section starts on that same line, so the header name and the page text stay lined up at every zoom level. */
-:root { --nx-edge: 99px; }
-@media (max-width: 760px) { :root { --nx-edge: 16px; } }
-.nx-wrap { max-width: calc(var(--nx-edge) + 1200px); margin: 0; padding: 0 28px 0 var(--nx-edge); }
-@media (max-width: 760px) { .nx-wrap { padding-right: 16px; } }
-.nx-sec { position: relative; padding: 92px 0; scroll-margin-top: 72px; font-family: var(--nx-sans); }
-.nx-sec--dark { background: var(--nx-navy); color: var(--nx-dark-text); }
-.nx-sec--light { background: var(--nx-paper); color: var(--nx-light-text); }
-.nx-h2 { margin: 0 0 16px; max-width: 24em; font-family: var(--nx-serif); font-weight: 500; font-size: clamp(1.9rem, 3.4vw, 2.8rem); line-height: 1.12; letter-spacing: -0.01em; }
-.nx-sec--dark .nx-h2 { color: #FFFFFF; }
-.nx-sec--light .nx-h2 { color: var(--nx-ink); }
-.nx-lead { margin: 0 0 40px; max-width: 58ch; font-size: 1.125rem; line-height: 1.65; }
-.nx-sec--dark .nx-lead { color: var(--nx-dark-text); }
-.nx-sec--light .nx-lead { color: var(--nx-light-text); }
-.nx-about .nx-lead { margin-bottom: 22px; }
-.nx-sec a:focus-visible, .nx-hero a:focus-visible, .nx-btn:focus-visible, .nx-link:focus-visible { outline: 2px solid var(--nx-hot); outline-offset: 3px; }
-
-/* buttons */
-.nx-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 24px; font-family: var(--nx-mono); font-size: 1rem; font-weight: 500; line-height: 1.2; text-align: center; text-decoration: none; border: 1.5px solid transparent; border-radius: 4px; background: none; cursor: pointer; transition: background-color 0.2s, border-color 0.2s, color 0.2s; }
-.nx-btn--solid { background: var(--nx-orange); border-color: var(--nx-orange); color: #FFFFFF; }
-.nx-btn--solid:hover { background: var(--nx-orange-dark); border-color: var(--nx-orange-dark); }
-.nx-sec--dark .nx-btn--outline, .nx-hero .nx-btn--outline { color: var(--nx-sub); border-color: rgba(228, 236, 243, 0.55); }
-.nx-sec--dark .nx-btn--outline:hover, .nx-hero .nx-btn--outline:hover { border-color: #FFFFFF; color: #FFFFFF; }
-.nx-sec--light .nx-btn--outline { color: var(--nx-ink); border-color: var(--nx-ink); }
-.nx-sec--light .nx-btn--outline:hover { background: var(--nx-ink); color: #FFFFFF; }
-.nx-btn--wa, .nx-btn--voice, .nx-btn--chat { color: var(--nx-btn-ink); }
-.nx-btn--wa { background: var(--nx-wa); border-color: var(--nx-wa); }
-.nx-btn--voice { background: var(--nx-call); border-color: var(--nx-call); }
-.nx-btn--chat { background: var(--nx-chat); border-color: var(--nx-chat); }
-.nx-btn--wa:hover, .nx-btn--voice:hover, .nx-btn--chat:hover { filter: brightness(1.08); }
-.nx-ic { width: 20px; height: 20px; flex: none; display: block; }
-.nx-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-/* the three buttons on page 2 and the two buttons in the cards: same height, same width */
-.nx-actions--p2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(272px, 280px)); gap: 14px; }
-.nx-actions--p2 .nx-btn, .nx-card__cta .nx-btn { width: 100%; min-height: 56px; }
-.nx-card__cta .nx-btn { padding-left: 12px; padding-right: 12px; gap: 8px; font-size: clamp(0.8125rem, calc((100cqw - 36px) / 13), 1rem); }
-.nx-link { display: inline-block; margin-top: auto; padding: 0; background: none; border: 0; border-bottom: 1px solid transparent; font-family: var(--nx-mono); font-size: 1rem; font-weight: 500; color: var(--nx-orange); cursor: pointer; text-decoration: none; align-self: flex-start; }
-.nx-link:hover { border-bottom-color: var(--nx-orange); }
-
-/* hero */
-.nx-hero { position: relative; overflow: hidden; min-height: 100vh; min-height: 100svh; padding: 116px 0 64px; padding-bottom: var(--nx-hero-pb, max(64px, 90vh)); background: var(--nx-navy); color: var(--nx-dark-text); font-family: var(--nx-sans); }
-.nx-hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(148, 172, 194, 0.10) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 172, 194, 0.10) 1px, transparent 1px); background-size: 42px 42px; -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.05) 75vh); mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.05) 75vh); pointer-events: none; }
-.nx-hero .nx-wrap { position: relative; }
-.nx-h1 { margin: 0 0 40px; font-family: var(--nx-serif); font-weight: 500; font-size: clamp(2.4rem, 4.6vw, 4rem); line-height: 1.08; letter-spacing: -0.015em; color: #FFFFFF; }
-.nx-h1 span { display: block; text-wrap: balance; }
-.nx-h1__hot { color: var(--nx-hot); }
-.nx-hero__copy { max-width: 720px; }
-.nx-sub { margin: 0 0 34px; max-width: 34em; font-size: 1.3rem; line-height: 1.55; color: var(--nx-sub); }
-
-/* orange bar: copied from the old page (.hero__role) */
-.nx-role { display: inline-block; margin: 0 0 34px; max-width: 720px; padding: 6px 14px; font-family: var(--nx-sans); font-size: clamp(1.1rem, 1.8vw, 1.35rem); font-weight: 600; line-height: 1.4; color: #FF7A47; text-wrap: balance; background: rgba(255, 122, 71, 0.08); border-left: 3px solid #FF7A47; border-radius: 2px; box-shadow: 0 0 22px rgba(255, 122, 71, 0.2); }
-/* hero badges and rating line: copied from the old page (8 Dec 2026) */
-.nx-hbadges { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 34px; }
-.nx-sec .nx-hbadges { margin-bottom: 36px; }
-.nx-hbadge { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 6px; border: 1px solid var(--bc); background: var(--bg); box-shadow: 0 0 16px var(--gl); font-family: var(--nx-sans); font-size: 0.82rem; line-height: 1; color: #94ACC2; }
-.nx-hbadge i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); box-shadow: 0 0 8px var(--c); }
-.nx-hbadge b { font-family: var(--nx-mono); font-size: 0.92rem; font-weight: 600; letter-spacing: 0.08em; color: var(--c); }
-.nx-hb--green { --c: #4ADE80; --bc: rgba(74, 222, 128, 0.45); --bg: rgba(74, 222, 128, 0.07); --gl: rgba(74, 222, 128, 0.16); }
-.nx-hb--orange { --c: #FF7A47; --bc: rgba(255, 122, 71, 0.45); --bg: rgba(255, 122, 71, 0.07); --gl: rgba(255, 122, 71, 0.16); }
-.nx-hb--cyan { --c: #22D3EE; --bc: rgba(34, 211, 238, 0.45); --bg: rgba(34, 211, 238, 0.07); --gl: rgba(34, 211, 238, 0.16); }
-.nx-rating { margin: 0; font-family: var(--nx-sans); font-size: 1.05rem; font-weight: 600; line-height: 1.4; color: #4ADE80; }
-.nx-hero .nx-sub { margin-bottom: 15px; max-width: 36rem; }
-.nx-hero .nx-role { margin-bottom: 17px; }
-.nx-hero .nx-hbadges { margin-bottom: 16px; }
-.nx-star { display: inline-block; width: 1.4em; text-align: center; }
-@media (min-width: 930px) { .nx-hero .nx-h1 { font-size: 4rem; } }
-a.nx-btn[href*="youtube.com"] { background: #E62117; border-color: #E62117; color: #FFFFFF; }
-a.nx-btn[href*="youtube.com"]:hover { background: #C4150C; border-color: #C4150C; color: #FFFFFF; }
-
-/* page 2: demo buttons, test results, reviews */
-/* page 2 is its own colour band (paper) with a heading, and page 1 ends with an orange line */
-.nx-hero { border-bottom: 3px solid var(--nx-hot); }
-.nx-p2 { padding: 64px 0 72px; }
-.nx-p2 .nx-h2 { margin-bottom: 32px; text-wrap: balance; }
-.nx-p2 .nx-proof { border-top-color: var(--nx-line-light); }
-.nx-p2 .nx-proof__label { color: #4F6272; }
-.nx-p2 .nx-stat__n { color: var(--nx-ink); }
-.nx-p2 .nx-stat__t { color: var(--nx-light-text); }
-.nx-p2 .nx-proof__link { color: var(--nx-orange); border-bottom-color: var(--nx-orange); }
-.nx-p2 .nx-proof__link:hover { color: var(--nx-ink); border-bottom-color: var(--nx-ink); }
-.nx-proof { margin-top: 56px; padding: 28px 0 0; border-top: 1px solid var(--nx-line-dark); }
-.nx-rev { padding-top: 64px; }
-.nx-rev__in { padding-top: 56px; border-top: 1px solid var(--nx-line-dark); }
-.nx-proof__label { margin: 0 0 20px; font-family: var(--nx-mono); font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--nx-steel); }
-.nx-proof__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 32px; align-items: start; }
-.nx-proof__link { align-self: center; }
-.nx-stat__n { margin: 0; font-family: var(--nx-serif); font-weight: 500; font-size: clamp(2rem, 3.4vw, 2.8rem); line-height: 1; color: #FFFFFF; }
-.nx-stat__t { margin: 10px 0 0; max-width: 24em; font-size: 1rem; line-height: 1.45; color: var(--nx-dark-text); }
-.nx-proof__link { font-family: var(--nx-mono); font-size: 1rem; font-weight: 500; color: var(--nx-hot); text-decoration: none; border-bottom: 1px solid var(--nx-hot); padding-bottom: 3px; white-space: nowrap; }
-.nx-proof__link:hover { color: #FFFFFF; border-color: #FFFFFF; }
-
-/* the eight round icons: a column on the right of page 1 (old #left-links) and a row in the footer on phones (old #social-bar) */
-.nx-rail { display: none; }
-@media (min-width: 761px) and (min-height: 440px) {
-  .nx-rail { position: absolute; right: 24px; top: 104px; z-index: 50; display: flex; flex-direction: column; gap: 5px; transform-origin: 100% 0; transform: scale(.92); }
-  #social-bar { display: none !important; }
-}
-.nx-rail a { display: flex; align-items: center; justify-content: center; width: 37.5px; height: 37.5px; border-radius: 7px; background: rgba(12, 32, 54, 0.9); border: 1px solid rgba(255, 255, 255, 0.1); transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; text-decoration: none; }
-.nx-rail svg { width: 29.6px; height: 45.6px; display: block; }
-.nx-rail a.sb-fiverr svg { width: 32px; height: 36px; }
-#social-bar { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 0 16px 22px; }
-#social-bar a { display: flex; align-items: center; justify-content: center; width: 67px; height: 67px; border-radius: 8px; background: rgba(12, 32, 54, 0.9); border: 1px solid rgba(255, 255, 255, 0.1); transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; text-decoration: none; }
-#social-bar svg { width: 37px; height: 57px; display: block; }
-#social-bar a.sb-fiverr svg { width: 55px; height: 45px; }
-.nx-rail a:hover, #social-bar a:hover { transform: scale(1.2); }
-.nx-rail a.sb-fiverr:hover, #social-bar a.sb-fiverr:hover { box-shadow: 0 0 12px #1dbf73; border-color: #1dbf73; }
-.nx-rail a.sb-upwork:hover, #social-bar a.sb-upwork:hover { box-shadow: 0 0 12px #14A800; border-color: #14A800; }
-.nx-rail a.sb-wa:hover, #social-bar a.sb-wa:hover { box-shadow: 0 0 12px #25D366; border-color: #25D366; }
-.nx-rail a.sb-email:hover, #social-bar a.sb-email:hover { box-shadow: 0 0 12px #C2461F; border-color: #C2461F; }
-.nx-rail a.sb-gh:hover, #social-bar a.sb-gh:hover { box-shadow: 0 0 12px #e0e0e0; border-color: #e0e0e0; }
-.nx-rail a.sb-li:hover, #social-bar a.sb-li:hover { box-shadow: 0 0 12px #0A66C2; border-color: #0A66C2; }
-.nx-rail a.sb-ig:hover, #social-bar a.sb-ig:hover { box-shadow: 0 0 12px #e1306c; border-color: #e1306c; }
-.nx-rail a.sb-fb:hover, #social-bar a.sb-fb:hover { box-shadow: 0 0 12px #1877F2; border-color: #1877F2; }
-@media (min-width: 761px) and (max-width: 1359px) { .nx-hero .nx-wrap { padding-right: 92px; } }
-
-
-.nx-grid { display: grid; gap: 24px; }
-.nx-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.nx-card { display: flex; flex-direction: column; padding: 28px 26px; background: #FFFFFF; border: 1px solid var(--nx-line-light); border-radius: 8px; }
-.nx-card__tag, .nx-status { margin: 0 0 12px; font-family: var(--nx-mono); font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--nx-orange); }
-.nx-card h3 { margin: 0 0 14px; font-family: var(--nx-serif); font-weight: 500; font-size: 1.35rem; line-height: 1.2; letter-spacing: -0.005em; color: var(--nx-ink); }
-.nx-card__text, .nx-demo__text { margin: 0 0 18px; font-size: 1.0625rem; line-height: 1.55; color: var(--nx-light-text); }
-.nx-demo__title { margin: 0 0 14px; font-family: var(--nx-serif); font-weight: 500; font-size: 1.35rem; line-height: 1.2; color: var(--nx-ink); }
-.nx-demo .nx-btn { margin-top: auto; align-self: flex-start; }
-.nx-card__cta { margin-top: auto; padding-top: 22px; container-type: inline-size; }
-.nx-demo__text { flex: 1 0 auto; }
-.nx-ticks { margin: 0; padding: 0; list-style: none; }
-.nx-ticks li { position: relative; margin: 0 0 11px; padding-left: 28px; font-size: 1.0625rem; line-height: 1.5; }
-.nx-ticks li:last-child { margin-bottom: 0; }
-.nx-ticks li::before { content: ""; position: absolute; left: 6px; top: 0.3em; width: 6px; height: 12px; border: solid var(--nx-tick-light); border-width: 0 2px 2px 0; transform: rotate(45deg); }
-.nx-sec--dark .nx-ticks li::before { border-color: var(--nx-tick-dark); }
-.nx-ticks strong { font-weight: 600; }
-.nx-sec--dark .nx-ticks strong { color: #FFFFFF; }
-.nx-sec--light .nx-ticks strong { color: var(--nx-ink); }
-
-/* section 3: badges and the five points */
-.nx-ticks--c li::before { border-color: var(--c); }
-.nx-sec--dark .nx-ticks--c li::before { border-color: var(--c); }
-.nx-sec--dark .nx-ticks--c strong { color: var(--c); }
-.nx-ticks--big { max-width: 860px; }
-.nx-ticks--big li { margin-bottom: 18px; padding: 0 0 18px 32px; font-size: 1.0625rem; border-bottom: 1px solid var(--nx-line-dark); }
-.nx-ticks--big li:last-child { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
-.nx-ticks--big li::before { top: 0.28em; }
-
-/* demos and reviews */
-.nx-review { display: block; padding: 12px; background: #FFFFFF; border-radius: 8px; text-decoration: none; transition: transform 0.2s ease; }
-.nx-review:hover { transform: translateY(-3px); }
-.nx-review img { width: 100%; height: auto; border-radius: 4px; }
-.nx-review span { display: block; margin-top: 10px; font-family: var(--nx-mono); font-size: 0.875rem; color: var(--nx-light-text); text-align: center; }
-
-/* projects */
-.nx-feature { flex-direction: initial; gap: 40px; margin: 0 0 24px; padding: 32px; }
-.nx-feature__main { flex: 1 1 52%; display: flex; flex-direction: column; align-items: flex-start; }
-.nx-feature__text { max-width: 64ch; margin: 0 0 18px; font-size: 1.0625rem; line-height: 1.55; color: var(--nx-light-text); }
-.nx-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 0; }
-.nx-tags span { padding: 5px 10px; font-family: var(--nx-mono); font-size: 0.8125rem; color: var(--nx-light-text); border: 1px solid var(--nx-line-light); border-radius: 4px; background: var(--nx-paper); }
-.nx-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.nx-projects .nx-card .nx-tags { margin-top: auto; }
-.nx-projects .nx-card .nx-link { margin-top: 0; }
-
-/* under the hood */
-.nx-group { padding: 24px 24px 26px; border: 1px solid var(--nx-line-dark); border-radius: 8px; background: rgba(148, 172, 194, 0.05); }
-.nx-group h3 { margin: 0 0 16px; font-family: var(--nx-serif); font-weight: 500; font-size: 1.35rem; line-height: 1.2; color: #FFFFFF; }
-.nx-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
-.nx-chip { display: inline-flex; align-items: center; padding: 8px 11px; font-family: var(--nx-mono); font-size: 0.875rem; line-height: 1.2; color: var(--nx-sub); border: 1px solid rgba(148, 172, 194, 0.35); border-radius: 4px; }
-
-/* about */
-.nx-about { display: grid; grid-template-columns: minmax(0, clamp(420px, 46%, 560px)) minmax(0, 1fr); gap: 56px; align-items: center; }
-.nx-about__cap { margin: 12px 0 0; font-size: 0.9375rem; line-height: 1.4; color: var(--nx-light-text); text-align: center; }
-
-/* contact */
-.nx-links { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 36px 0 0; }
-.nx-links a { font-family: var(--nx-mono); font-size: 0.9375rem; color: var(--nx-steel); text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px; }
-.nx-links a:hover { color: var(--nx-sub); border-bottom-color: var(--nx-hot); }
-.nx-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 48px 0 0; padding: 0; border: 1px solid var(--nx-line-dark); border-radius: 6px; }
-.nx-facts div { padding: 16px 20px; border-left: 1px solid var(--nx-line-dark); }
-.nx-facts div:first-child { border-left: 0; }
-.nx-facts dt { margin: 0; font-family: var(--nx-mono); font-size: 0.8125rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--nx-steel); }
-.nx-facts dd { margin: 6px 0 0; font-family: var(--nx-mono); font-size: 0.9375rem; color: var(--nx-sub); }
-
-/* demo video windows */
-.nx-modal { display: none; position: fixed; inset: 0; z-index: 10000; align-items: center; justify-content: center; padding: 20px; background: rgba(0, 0, 0, 0.82); }
-.nx-modal__box { position: relative; width: 100%; max-width: 860px; max-width: min(860px, calc(80vh * var(--nx-arn, 1.7778))); }
-.nx-modal__close { position: absolute; top: -46px; right: 0; padding: 6px 12px; font-size: 1.9rem; line-height: 1; color: #FFFFFF; background: none; border: 0; cursor: pointer; }
-/* video window: cover picture, play button and loading spinner (no black screen) */
-.nx-vid { position: relative; width: 100%; overflow: hidden; background: var(--nx-navy); border-radius: 10px; aspect-ratio: var(--nx-arn, 1.7778); }
-.nx-vid video { display: block; width: 100%; height: 100%; object-fit: contain; background: var(--nx-navy); }
-.nx-vid__play { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; width: 100%; margin: 0; padding: 0; border: 0; background: transparent; cursor: pointer; }
-.nx-vid--js .nx-vid__play { display: flex; }
-.nx-vid.is-started .nx-vid__play, .nx-vid.is-loading .nx-vid__play, .nx-vid.is-error .nx-vid__play { display: none; }
-.nx-vid__disc { display: flex; align-items: center; justify-content: center; width: clamp(52px, 13%, 84px); aspect-ratio: 1; border-radius: 50%; background: var(--nx-orange); box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.18), 0 8px 26px rgba(0, 0, 0, 0.45); transition: background 0.15s, transform 0.15s; }
-.nx-vid__disc svg { display: block; width: 42%; height: auto; margin-left: 6%; fill: #FFFFFF; }
-.nx-vid__play:hover .nx-vid__disc { background: var(--nx-hot); transform: scale(1.06); }
-.nx-vid__play:focus-visible { outline: 3px solid var(--nx-hot); outline-offset: -5px; border-radius: 10px; }
-.nx-vid__load { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 0 16px; text-align: center; pointer-events: none; background: rgba(12, 32, 54, 0.45); color: #FFFFFF; font-family: var(--nx-mono); font-size: 0.9375rem; line-height: 1.4; }
-.nx-vid.is-loading .nx-vid__load, .nx-vid.is-error .nx-vid__load { display: flex; }
-.nx-vid__msg { padding: 6px 12px; border-radius: 999px; background: rgba(12, 32, 54, 0.88); }
-.nx-about__media .nx-vid:not(.is-error) .nx-vid__msg { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.nx-spin { width: 46px; height: 46px; border: 4px solid rgba(255, 255, 255, 0.28); border-top-color: var(--nx-hot); border-radius: 50%; animation: nx-spin 0.8s linear infinite; }
-.nx-vid.is-error .nx-spin { display: none; }
-@keyframes nx-spin { to { transform: rotate(360deg); } }
-
-/* old parts that stay: nothing under 13px */
-html body .site-header .brand small, html body .site-footer p { font-size: 13px !important; }
-.site-nav__list a { font-size: max(14px, 0.9rem); }
-.title-block__cell dt { font-size: 13px; }
-html body #chat-head small { font-size: 13px; }
-
-/* phone menu: the old one was hidden below 761px and unreadable between 761px and 900px */
-@media (max-width: 900px) {
-  html body .site-header .nav-toggle { display: flex !important; margin-left: auto !important; }
-  html body .site-header .nav-toggle span { background: #FFFFFF !important; }
-  html body .site-header .site-nav { display: none !important; }
-  html body .site-header.nav-open { background: #0C2036 !important; }
-  html body .site-header.nav-open .brand { color: #FFFFFF !important; }
-  html body .site-header.nav-open .brand small { color: #C9D6E2 !important; }
-  html body .site-header.nav-open .site-nav { display: block !important; position: absolute; top: 100%; left: 0; right: 0; margin: 0 !important; padding: 4px 20px 14px; background: #0C2036; border-bottom: 1px solid rgba(148, 172, 194, 0.30); box-shadow: 0 18px 30px rgba(0, 0, 0, 0.35); }
-  html body .site-header.nav-open .site-nav__list { position: static !important; display: flex !important; flex-direction: column; gap: 0 !important; width: auto; max-height: none; margin: 0; padding: 0; background: transparent !important; border: 0; box-shadow: none; transform: none !important; opacity: 1 !important; visibility: visible !important; }
-  html body .site-header.nav-open .site-nav__list li { width: 100%; }
-  html body .site-header.nav-open .site-nav__list a { display: block; width: 100%; padding: 14px 0 !important; font-size: 1rem !important; color: #E4ECF3 !important; border-bottom: 1px solid rgba(148, 172, 194, 0.20); }
-  html body .site-header.nav-open .site-nav__list li:last-child a { border-bottom: 0; }
-  html body .site-header.nav-open .site-nav__list a.is-active { color: #FF7A47 !important; }
-}
-
-/* tablet and phone */
-@media (max-width: 1000px) {
-  .nx-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .nx-feature { flex-direction: column; gap: 24px; }
-  .nx-proof__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .nx-proof__link { grid-column: 1 / -1; justify-self: start; }
-  .nx-about { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .nx-about__media { max-width: 640px; }
-}
-@media (max-width: 900px) {
-  .nx-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .nx-facts div:nth-child(3) { border-left: 0; }
-  .nx-facts div:nth-child(n+3) { border-top: 1px solid var(--nx-line-dark); }
-}
-@media (max-width: 600px) {
-  .nx-actions--p2 { grid-template-columns: minmax(0, 1fr); }
-}
-@media (max-width: 700px) {
-  .nx-hbadges { gap: 8px; }
-  .nx-hbadge { padding: 8px 10px; font-size: 0.8125rem; }
-  .nx-hbadge b { font-size: 0.8125rem; }
-  .nx-sec { padding: 60px 0; }
-  .nx-hero { padding-top: 96px; }
-  .nx-grid--3 { grid-template-columns: minmax(0, 1fr); }
-  .nx-proof__grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
-  .nx-feature { padding: 24px 20px; }
-  .nx-actions .nx-btn { width: 100%; }
-  .nx-facts { grid-template-columns: minmax(0, 1fr); }
-  .nx-facts div { border-left: 0; border-top: 1px solid var(--nx-line-dark); }
-  .nx-facts div:first-child { border-top: 0; }
-}
-</style>
+</script>
 </head>
 <body>
-<div id="cursor-dot"></div>
-<div id="cursor-ring"></div>
-<!-- <a class="skip-link" href="#main">Skip to content</a> -->
+<a class="skip-link" href="#main">Skip to content</a>
 
-<style>
-  /* ============================================
-     HEADER — clean, smaller, professional
-     Desktop + Tablet + Mobile tested spec
-     ============================================ */
-  .site-header {
-    padding: 14px 0 !important;
-  }
-  .site-header .wrap {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    gap: 24px !important;
-    max-width: 1280px !important;
-    margin: 0 auto !important;
-    padding: 0 28px 0 110px !important;
-  }
-  .brand {
-    display: flex !important;
-    align-items: center !important;
-    gap: 10px !important;
-    text-decoration: none !important;
-    color: #FFFFFF !important;
-    white-space: nowrap !important;
-  }
-  .brand__initials { width: 30px !important; height: 30px !important; font-size: 13px !important; }
-  .brand span {
-    display: flex !important;
-    flex-direction: column !important;
-    line-height: 1.25 !important;
-  }
-  .brand span strong {
-    font-family: 'IBM Plex Sans', sans-serif !important;
-    font-size: 20px !important;
-    font-weight: 600 !important;
-    color: #FFFFFF !important;
-    letter-spacing: 0 !important;
-    white-space: nowrap !important;
-  }
-  .brand small {
-    font-family: 'IBM Plex Sans', sans-serif !important;
-    font-size: 13px !important;
-    font-weight: 400 !important;
-    color: #B8C5D1 !important;
-    letter-spacing: 0.02em !important;
-    margin-top: 2px !important;
-    white-space: nowrap !important;
-  }
-  .site-nav { margin-left: auto !important; }
-  .site-nav__list {
-    display: flex !important;
-    gap: 28px !important;
-    list-style: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-  .site-nav__list a {
-    font-family: 'IBM Plex Sans', sans-serif !important;
-    font-size: 15px !important;
-    font-weight: 500 !important;
-    color: #B8C5D1 !important;
-    text-decoration: none !important;
-    transition: color 0.15s ease !important;
-    padding: 4px 0 !important;
-  }
-  .site-nav__list a:hover,
-  .site-nav__list a.is-active {
-    color: #FFFFFF !important;
-  }
-
-  /* TABLET */
-  @media (max-width: 1024px) {
-    .site-nav__list { gap: 20px !important; }
-    .site-nav__list a { font-size: 14px !important; }
-    .brand span strong { font-size: 18px !important; }
-    .brand small { font-size: 12px !important; }
-  }
-
-  /* MOBILE */
-  @media (max-width: 760px) {
-    .site-header .wrap { padding: 0 16px !important; gap: 12px !important; }
-    .brand__initials { width: 30px !important; height: 30px !important; font-size: 13px !important; }
-    .brand span strong { font-size: 16px !important; }
-    .brand small { font-size: 11px !important; white-space: normal !important; }
-    .site-nav { display: none !important; }
-    .nav-toggle { display: flex !important; margin-left: auto !important; }
-  }
-</style>
+<!-- Icons, drawn once and used everywhere with <use> -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1.1-4.2A7.5 7.5 0 1 1 20 12.5z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M8 7.5h8M8 11h6"/></g></symbol>
+  <symbol id="i-test" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6.5L4.8 18.3A1.8 1.8 0 0 0 6.4 21h11.2a1.8 1.8 0 0 0 1.6-2.7L14 9.5V3"/><path d="M7.5 15h9"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v2.5"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9L12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v5c1.6 1.6 3.4 2.5 5.5 2.5s3.9-.9 5.5-2.5v-5M21.5 9v5"/></g></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></g></symbol>
+  <symbol id="i-sheet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></g></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></symbol>
+  <symbol id="i-li" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+  <symbol id="i-upwork" viewBox="0 0 24 24"><path fill="currentColor" d="M18.56 13.16c-1.1 0-2.13-.47-3.07-1.23l.23-1.08.01-.04c.2-1.14.85-3.06 2.83-3.06a2.7 2.7 0 0 1 0 5.41zm0-8.14c-2.54 0-4.5 1.65-5.3 4.37-1.22-1.84-2.15-4.04-2.69-5.9H7.83v7.11a2.55 2.55 0 0 1-5.1 0V3.49H0v7.11a5.29 5.29 0 0 0 10.56 0v-1.19c.53 1.11 1.18 2.23 1.98 3.22l-1.68 7.88h2.8l1.21-5.71c1.06.68 2.29 1.11 3.69 1.11 3 0 5.44-2.45 5.44-5.45a5.45 5.45 0 0 0-5.44-5.44z"/></symbol>
+  <symbol id="i-fiverr" viewBox="-1 5 26 14"><path fill="currentColor" d="M23 15.59a1 1 0 1 0 0-1.99 1 1 0 0 0 0 1.99zm-1-3.71h-.85c-.55 0-.84.41-.84 1.1v2.46H19.7v-3.56h-.68c-.55 0-.84.41-.84 1.1v2.46h-1.61v-4.87h1.61v.74c.26-.58.63-.74 1.16-.74h1.97v.74c.27-.58.63-.74 1.17-.74H23v1.31zm-6.79 1.5h-3.36c.09.55.43.86 1.01.86.43 0 .73-.17.83-.49l1.42.4c-.35.85-1.22 1.37-2.25 1.37-1.75 0-2.55-1.36-2.55-2.52 0-1.14.7-2.5 2.45-2.5 1.86 0 2.47 1.38 2.47 2.4 0 .23-.01.37-.02.48zm-1.56-.94c-.04-.42-.34-.81-.89-.81-.51 0-.81.22-.91.81h1.8zm-7.14 3h1.42l1.77-4.87h-1.62l-.86 2.84-.88-2.84H5.72l1.79 4.87zm-6.6 0h1.6v-3.56h1.52v3.56h1.6v-4.87H2.51v-.3c0-.33.24-.54.61-.54h.92V8.41h-1.2c-1.16 0-1.94.71-1.94 1.76v.4H0v1.31h.91v3.56z"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></symbol>
+</svg>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8.5 7H17v8.5"/></symbol>
+</svg>
 
 <header class="site-header" id="siteHeader">
   <div class="wrap">
-    <a class="brand" href="#top">
-      
-      <span>
-        <strong>Affan Ahmed Khan</strong>
-        <small>Replies for every call, message and email</small>
-      </span>
+    <a class="brand" href="#top" aria-label="Affan Ahmed Khan, AI engineer, home">
+      <span class="brand__mark" aria-hidden="true">A<img src="affan-photo.jpg" alt="" width="44" height="44" onerror="this.remove()"></span>
+      <span class="brand__text"><span class="brand__name">Affan Ahmed Khan</span><span class="brand__role">MS in AI</span></span>
     </a>
-
-    <nav class="site-nav" aria-label="Primary">
-      <ul class="site-nav__list">
-        <li><a href="#top">Home</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#demos">Demos</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu"><span></span></button>
+    <nav class="nav" id="siteNav" aria-label="Main">
+      <ul class="nav__list"><li><a href="#about">About</a></li><li><a href="#channels">Channels</a></li><li><a href="#demos">Demos</a></li><li><a href="#work">Work</a></li><li><a href="#faq">FAQ</a></li></ul>
+      <div class="nav__end">
+        <a class="btn btn--primary btn--small" href="#contact" data-track="nav_contact">Contact</a>
+      </div>
     </nav>
-
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteHeader">
-      <span></span><span></span><span></span>
-    </button>
   </div>
 </header>
 
 <main id="main">
-<svg class="nx-sprite" width="0" height="0" aria-hidden="true" focusable="false"><defs><linearGradient id="ig-g" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f09433"/><stop offset="50%" stop-color="#dc2743"/><stop offset="100%" stop-color="#bc1888"/></linearGradient></defs><symbol id="ic-fiverr" viewBox="0 8 24 8"><path fill="#1dbf73" d="M23.004 15.588a.995.995 0 1 0 .002-1.99.995.995 0 0 0-.002 1.99zm-.996-3.705h-.85c-.546 0-.84.41-.84 1.092v2.466h-1.61v-3.558h-.684c-.547 0-.84.41-.84 1.092v2.466h-1.61v-4.874h1.61v.74c.264-.574.626-.74 1.163-.74h1.972v.74c.264-.574.625-.74 1.162-.74h.527v1.316zm-6.786 1.501h-3.359c.088.546.43.858 1.006.858.43 0 .732-.175.83-.487l1.425.4c-.351.848-1.22 1.364-2.255 1.364-1.748 0-2.549-1.355-2.549-2.515 0-1.14.703-2.505 2.45-2.505 1.856 0 2.471 1.384 2.471 2.408 0 .224-.01.37-.02.477zm-1.562-.945c-.04-.42-.342-.81-.889-.81-.508 0-.81.225-.908.81h1.797zM7.508 15.44h1.416l1.767-4.874h-1.62l-.86 2.837-.878-2.837H5.72l1.787 4.874zm-6.6 0H2.51v-3.558h1.524v3.558h1.591v-4.874H2.51v-.302c0-.332.235-.536.606-.536h.918V8.412H2.85c-1.162 0-1.943.712-1.943 1.755v.4H0v1.316h.908v3.558z"/></symbol><symbol id="ic-upwork" viewBox="0 0 24 24"><path fill="#14A800" d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></symbol><symbol id="ic-wa" viewBox="0 0 24 24"><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></symbol><symbol id="ic-wa-mono" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></symbol><symbol id="ic-email" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" fill="none" stroke="#C2461F" stroke-width="1.8"/><path d="M2 8l10 6 10-6" fill="none" stroke="#C2461F" stroke-width="1.8" stroke-linecap="round"/></symbol><symbol id="ic-gh" viewBox="0 0 24 24"><path fill="#f0f6fc" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="ic-li" viewBox="0 0 24 24"><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol><symbol id="ic-ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="url(#ig-g)"/><circle cx="12" cy="12" r="4.5" stroke="white" stroke-width="1.8" fill="none"/><circle cx="17.5" cy="6.5" r="1.3" fill="white"/></symbol><symbol id="ic-fb" viewBox="0 0 24 24"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></symbol></svg>
-
-  <!-- ===================== 1. PAGE 1: HERO ===================== -->
-  <section class="nx-hero" id="top">
-    <nav class="nx-rail" aria-label="Contact links"><a class="sb-fiverr" href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener" title="Fiverr" aria-label="Fiverr"><svg aria-hidden="true" focusable="false"><use href="#ic-fiverr"></use></svg></a><a class="sb-upwork" href="https://www.upwork.com/freelancers/~0129cefe25dc1be5de" target="_blank" rel="noopener" title="Upwork" aria-label="Upwork"><svg aria-hidden="true" focusable="false"><use href="#ic-upwork"></use></svg></a><a class="sb-wa" href="https://wa.me/923242639275" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><svg aria-hidden="true" focusable="false"><use href="#ic-wa"></use></svg></a><a class="sb-email" href="mailto:affan@affankhan.net" title="Email" aria-label="Email"><svg aria-hidden="true" focusable="false"><use href="#ic-email"></use></svg></a><a class="sb-gh" href="https://github.com/Affandatasci" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" focusable="false"><use href="#ic-gh"></use></svg></a><a class="sb-li" href="https://www.linkedin.com/in/affan-ahmed-mech22-ai-26-ned/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg aria-hidden="true" focusable="false"><use href="#ic-li"></use></svg></a><a class="sb-ig" href="https://www.instagram.com/affanned1999/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg aria-hidden="true" focusable="false"><use href="#ic-ig"></use></svg></a><a class="sb-fb" href="https://www.facebook.com/groups/704122694970810" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg aria-hidden="true" focusable="false"><use href="#ic-fb"></use></svg></a></nav>
-    <div class="nx-wrap">
-      <h1 class="nx-h1"><span>A customer calls at 10 PM.</span><span>No answer?</span><span class="nx-h1__hot">your competitor wins</span></h1>
-
-      <div class="nx-hero__copy">
-        <p class="nx-sub">Stop losing paid leads to missed calls and texts. I create 24/7 systems that answer, book, and log each inquiry in your voice.</p>
-        <p class="nx-role">Not a basic chatbot</p>
-        <div class="nx-hbadges">
-          <span class="nx-hbadge nx-hb--green"><i></i><b>TESTED</b>(Evaluation)</span>
-          <span class="nx-hbadge nx-hb--orange"><i></i><b>ATTACKED</b>(AI security)</span>
-          <span class="nx-hbadge nx-hb--cyan"><i></i><b>WATCHED</b>(MLOps)</span>
+  <!-- 1. HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero__copy">
+      <div class="hero__copy-inner">
+        <p class="hero__tag">For businesses that run on calls and messages</p>
+        <h1 id="hero-title">Stop losing customers to <span class="underline">slow replies.</span></h1>
+        <p class="hero__lead">One AI assistant that answers your calls, WhatsApp, website chat and email, around the clock, using only what your business has told it.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#demos" data-track="hero_demo">Try a live demo</a>
         </div>
-        <p class="nx-rating"><span class="nx-star">&#11088;</span> 5.0 out of 5 on Fiverr &middot; Clients in three countries: UK, Australia, Jordan</p>
+        <ul class="skills" aria-label="What I specialise in">
+          <li class="skill"><svg class="skill__icon" aria-hidden="true"><use href="#i-test"></use></svg><div class="skill__text"><b>AI Evaluation</b><span>Scored test sets, re-run on every change</span></div></li>
+          <li class="skill"><svg class="skill__icon" aria-hidden="true"><use href="#i-shield"></use></svg><div class="skill__text"><b>Advanced AI Security</b><span>Prompt-injection and data-leak testing</span></div></li>
+          <li class="skill"><svg class="skill__icon" aria-hidden="true"><use href="#i-eye"></use></svg><div class="skill__text"><b>MLOps</b><span>Logging, monitoring and alerts in production</span></div></li>
+        </ul>
       </div>
     </div>
-  </section>
-
-  <!-- ===================== 2. PAGE 2: DEMO BUTTONS, TEST RESULTS, REVIEWS ===================== -->
-  <section class="nx-sec nx-sec--light nx-p2" id="proof" aria-label="Demo videos and test results">
-    <div class="nx-wrap">
-      <h2 class="nx-h2">See it work, then check the proof</h2>
-      <div class="nx-actions nx-actions--p2">
-        <button type="button" class="nx-btn nx-btn--voice" data-open-modal="voice-modal" aria-label="Watch the Automated Call Agent demo video"><span aria-hidden="true">&#9654;</span> Automated Call Agent</button>
-        <button type="button" class="nx-btn nx-btn--wa" data-open-modal="wa-modal" aria-label="Watch the WhatsApp Bot demo video"><span aria-hidden="true">&#9654;</span> WhatsApp Bot</button>
-        <a class="nx-btn nx-btn--chat" href="https://huggingface.co/spaces/AffanAIEngr/RAG" target="_blank" rel="noopener">Open the live chat</a>
-      </div>
-
-      <div class="nx-proof">
-        <p class="nx-proof__label">From my own test project: SEC filings Q and A</p>
-        <div class="nx-proof__grid">
-          <div class="nx-stat"><p class="nx-stat__n">Over 1,500</p><p class="nx-stat__t">automated tests, 0 failing</p></div>
-          <div class="nx-stat"><p class="nx-stat__n">7 of 40</p><p class="nx-stat__t">attack messages flagged with guards off, 0 with guards on</p></div>
-          <div class="nx-stat"><p class="nx-stat__n">74 of 75</p><p class="nx-stat__t">test answers backed by the source text</p></div>
-          <a class="nx-proof__link" href="https://github.com/Affandatasci/filings-analyst" target="_blank" rel="noopener">Read the results &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== 3. WHAT CLIENTS SAY (moved up, it is part of page 2) ===================== -->
-  <section class="nx-sec nx-sec--dark nx-rev" id="reviews">
-    <div class="nx-wrap">
-      <div class="nx-rev__in">
-      <h2 class="nx-h2">What clients say</h2>
-      <p class="nx-lead">Five-star reviews from my Fiverr profile. Tap one to open the profile.</p>
-      <div class="nx-grid nx-grid--3 nx-reviews">
-        <a class="nx-review" href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener" title="View this review on Fiverr">
-          <img src="6.jpeg" width="637" height="292" alt="5-star review from UK client on Fiverr" loading="lazy" decoding="async">
-          <span>UK client, Fiverr</span>
-        </a>
-        <a class="nx-review" href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener" title="View this review on Fiverr">
-          <img src="4.jpeg" width="610" height="282" alt="5-star review from Australian client on Fiverr" loading="lazy" decoding="async">
-          <span>Australian client, Fiverr</span>
-        </a>
-        <a class="nx-review" href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener" title="View this review on Fiverr">
-          <img src="2.jpeg" width="625" height="297" alt="5-star review from Jordan client on Fiverr" loading="lazy" decoding="async">
-          <span>Jordan client, Fiverr</span>
-        </a>
-      </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== 4. WHO BUILDS IT (moved up: it comes right after What clients say) ===================== -->
-  <section class="nx-sec nx-sec--light" id="about">
-    <div class="nx-wrap">
-      <div class="nx-about">
-        <div class="nx-about__media">
-          <div class="nx-vid" style="--nx-arn: 1.7792">
-            <video class="nx-about__video" src="intro-video.mp4" poster="intro-cover.jpg" controls playsinline preload="none" aria-label="Video of Affan Ahmed Khan"></video>
-            <button type="button" class="nx-vid__play" aria-label="Play the 38-second intro video"><span class="nx-vid__disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></button>
-            <div class="nx-vid__load" role="status"><span class="nx-spin" aria-hidden="true"></span><span class="nx-vid__msg">Loading video...</span></div>
+    <div class="hero__stage">
+      <figure class="phone-wrap" aria-label="Example WhatsApp conversation with an AI assistant, for illustration">
+        <div class="phone">
+          <div class="phone__screen">
+            <div class="phone__top">
+              <div class="phone__notch"></div>
+              <div class="phone__contact">
+                <span class="phone__avatar" aria-hidden="true">Y</span>
+                <div><p class="phone__name">Your Business</p><p class="phone__status">AI assistant &middot; online</p></div>
+              </div>
+            </div>
+            <div class="chat">
+              <span class="chat__day">Today, 10:04 PM</span>
+              <p class="bubble bubble--in">Hi, are you open tomorrow? Can I book for 4 people?<time>22:04</time></p>
+              <p class="bubble bubble--out">Yes, we open at 12 PM tomorrow. What time would you like for 4 people?<time>22:04</time></p>
+              <p class="bubble bubble--in">7:30 please, name is Sara<time>22:05</time></p>
+              <p class="bubble bubble--out">Done. Table for 4 at 7:30 PM, under Sara. See you tomorrow!<time>22:05</time></p>
+              <p class="bubble bubble--in">Thank you!<time>22:05</time></p>
+            </div>
+            <div class="phone__input" aria-hidden="true">Message</div>
           </div>
-          <p class="nx-about__cap">38-second intro. Watch before you message.</p>
         </div>
-        <div class="nx-about__body">
-          <h2 class="nx-h2">Who builds it</h2>
-          <p class="nx-lead">I&rsquo;m Affan, an AI Engineer in Karachi. I hold an MS in AI from NED University. I build assistants that answer your customers on WhatsApp, the phone and email, then I test them, attack them and watch them like software.</p>
-          <p class="nx-lead">I build agentic RAG systems end to end, then secure them (<span style="white-space: nowrap">red-teaming</span>), evaluate them and ship them with MLOps and CI/CD, so every system I hand over comes with proof that it works.</p>
-          <a class="nx-btn nx-btn--outline" href="https://www.youtube.com/@Affan_Agentic_AI" target="_blank" rel="noopener">My YouTube channel</a>
+        <div class="float-card float-card--replied" aria-hidden="true"><strong>Replied</strong><span>at 10 PM</span></div>
+        <div class="float-card float-card--saved" aria-hidden="true"><strong>Booking saved</strong><span>to Google Sheets</span></div>
+      </figure>
+      <p class="hero__note">Example conversation, for illustration</p>
+    </div>
+  </section>
+
+  <!-- 2. HI, I'M AFFAN -->
+  <section class="about on-dark" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about__grid">
+        <div class="intro-video" id="introVideo">
+          <video src="intro-video.mp4" poster="intro-cover.jpg" playsinline preload="none" aria-label="38-second intro video from Affan Ahmed Khan"></video>
+          <button type="button" class="intro-video__play" aria-label="Play the 38-second intro video">
+            <span class="chip">38-second intro</span>
+            <span class="play-dot" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-play"></use></svg></span>
+          </button>
+          <p class="video-msg" role="status"></p>
+        </div>
+        <div>
+          <p class="eyebrow">Who you work with</p>
+          <h2 id="about-title">Hi, I'm Affan.</h2>
+          <p class="about__text">An AI engineer with an MS in AI from NED University. I build retrieval-based assistants, red-team them, measure them, and keep watching them once they are live, so you never have to wonder what your assistant said.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="https://wa.me/923242639275" target="_blank" rel="noopener" data-track="about_whatsapp"><svg class="i" aria-hidden="true"><use href="#i-wa"></use></svg> Message me on WhatsApp</a>
+            <a class="btn btn--ghost" href="mailto:affan@affankhan.net" data-track="about_email"><svg class="i" aria-hidden="true"><use href="#i-mail"></use></svg> affan@affankhan.net</a>
+          </div>
+          <div class="also-on">
+            <span>Also on</span>
+            <a href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener">Fiverr</a>
+            <a href="https://www.upwork.com/freelancers/~0129cefe25dc1be5de" target="_blank" rel="noopener">Upwork</a>
+            <a href="https://www.linkedin.com/in/affan-ahmed-mech22-ai-26-ned/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/Affandatasci" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.youtube.com/@Affan_Agentic_AI" target="_blank" rel="noopener">YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="proof">
+        <div class="rating">
+          <p class="rating__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p class="rating__text"><a href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener">5.0 on Fiverr</a> &middot; Clients in the UK, Australia and Jordan</p>
+        </div>
+        <div class="reviews">
+        <a class="review" href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener"><figure style="margin:0"><img src="6.jpeg" alt="Fiverr review from a client in the United Kingdom" loading="lazy" decoding="async" width="630" height="290"><figcaption>United Kingdom <span>&#9733; 5.0</span></figcaption></figure></a>
+        <a class="review" href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener"><figure style="margin:0"><img src="4.jpeg" alt="Fiverr review from a client in Australia" loading="lazy" decoding="async" width="630" height="290"><figcaption>Australia <span>&#9733; 5.0</span></figcaption></figure></a>
+        <a class="review" href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener"><figure style="margin:0"><img src="2.jpeg" alt="Fiverr review from a client in Jordan" loading="lazy" decoding="async" width="630" height="290"><figcaption>Jordan <span>&#9733; 5.0</span></figcaption></figure></a>
+        </div>
+        <p class="proof__foot">Click a review to see it on my Fiverr profile.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. DEMOS -->
+  <section class="section" id="demos" aria-labelledby="demos-title">
+    <div class="wrap">
+      <div class="head-row">
+        <div>
+          <p class="eyebrow">See it work</p>
+          <h2 class="section-title" id="demos-title">Real recordings. No slides.</h2>
+        </div>
+        <a class="text-link" href="#live-demos">Try the live chat demos &rarr;</a>
+      </div>
+      <div class="demos">
+        <button type="button" class="video-card " data-video="shopify" aria-label="Play video: Shopify order lookup on WhatsApp"><img src="demo-shopify.jpg" alt="" loading="lazy" decoding="async"><span class="play-dot" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-play"></use></svg></span><span class="video-card__label">Shopify order lookup on WhatsApp</span></button>
+        <button type="button" class="video-card " data-video="voice" aria-label="Play video: Phone receptionist"><img src="demo-voice.jpg" alt="" loading="lazy" decoding="async"><span class="play-dot" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-play"></use></svg></span><span class="video-card__label">Phone receptionist</span></button>
+        <button type="button" class="video-card " data-video="whatsapp" aria-label="Play video: WhatsApp assistant"><img src="demo-whatsapp.jpg" alt="" loading="lazy" decoding="async"><span class="play-dot" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-play"></use></svg></span><span class="video-card__label">WhatsApp assistant</span></button>
+      </div>
+      <p class="demos__note">Each video is a real run of the assistant, recorded end to end.</p>
+      <div class="live-demos" id="live-demos">
+        <a class="text-link" href="https://huggingface.co/spaces/AffanAIEngr/RAG" target="_blank" rel="noopener" data-track="live_rag">Live demo: document Q&amp;A chatbot &rarr;</a>
+        <a class="text-link" href="https://onlinefitness.streamlit.app/" target="_blank" rel="noopener" data-track="live_fitness">Live demo: fitness assistant &rarr;</a>
+        <a class="text-link" href="https://wa.me/923373978362" target="_blank" rel="noopener" data-track="whatsapp_demo_bot">WhatsApp demo bot &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CHANNELS -->
+  <section class="section" id="channels" aria-labelledby="channels-title">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <h2 class="section-title" id="channels-title">One assistant, every channel</h2>
+        <p class="section-sub">Choose a channel to see what it does for you.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Channels">
+        <button type="button" class="tab" role="tab" id="tab-phone" aria-controls="panel-phone" aria-selected="false" tabindex="-1" data-channel="phone">Phone calls</button>
+        <button type="button" class="tab" role="tab" id="tab-whatsapp" aria-controls="panel-whatsapp" aria-selected="true" tabindex="0" data-channel="whatsapp">WhatsApp &amp; website</button>
+        <button type="button" class="tab" role="tab" id="tab-email" aria-controls="panel-email" aria-selected="false" tabindex="-1" data-channel="email">Email</button>
+        <button type="button" class="tab" role="tab" id="tab-shopify" aria-controls="panel-shopify" aria-selected="false" tabindex="-1" data-channel="shopify">Shopify orders</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-phone" aria-labelledby="tab-phone" tabindex="0" hidden>
+        <div>
+          <h3>Phone receptionist</h3>
+          <p class="panel__text">It picks up day and night, answers questions about your hours, prices and location, and books appointments for you.</p>
+          <ul class="checks"><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Answers every call, day and night</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Books appointments into your Google Sheet</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Answers hours, prices and location questions</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Logs every call so you can check it</li></ul>
+          <button type="button" class="text-link" data-video="voice">Watch the phone demo &rarr;</button>
+        </div>
+        <div><button type="button" class="video-card video-card--panel" data-video="voice" aria-label="Play video: Phone receptionist, recorded demo"><img src="demo-voice.jpg" alt="" loading="lazy" decoding="async"><span class="play-dot" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-play"></use></svg></span><span class="video-card__label">Phone receptionist, recorded demo</span></button></div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-whatsapp" aria-labelledby="tab-whatsapp" tabindex="0">
+        <div>
+          <h3>WhatsApp and website chat</h3>
+          <p class="panel__text">Your customers write the way they already do. The assistant answers in seconds, from your own information, and steps aside when a person is needed.</p>
+          <ul class="checks"><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Answers only from your documents</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Takes bookings and orders in the chat</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Looks up Shopify orders, read only</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Hands the chat to you when it should</li></ul>
+          <a class="text-link" href="https://wa.me/923373978362" target="_blank" rel="noopener" data-track="whatsapp_demo_bot">Try the WhatsApp demo bot &rarr;</a>
+        </div>
+        <div><button type="button" class="video-card video-card--panel" data-video="whatsapp" aria-label="Play video: WhatsApp assistant, recorded demo"><img src="demo-whatsapp.jpg" alt="" loading="lazy" decoding="async"><span class="play-dot" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-play"></use></svg></span><span class="video-card__label">WhatsApp assistant, recorded demo</span></button></div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-email" aria-labelledby="tab-email" tabindex="0" hidden>
+        <div>
+          <h3>Email assistant</h3>
+          <p class="panel__text">It reads incoming mail, drafts the replies, and holds anything unclear until you approve it.</p>
+          <ul class="checks"><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Drafts replies for you to send</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Holds unclear emails for your approval</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Blocks card numbers and unknown phone numbers</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Rejects made-up order IDs</li></ul>
+          <a class="text-link" href="case-study-email-agent.html">Read how the email agent works &rarr;</a>
+        </div>
+        <div><div class="mail-mock" role="img" aria-label="Example inbox: one reply drafted, one refund held for approval, one message with a card number blocked">
+            <div class="mail-mock__bar"><span>Inbox</span><span>Example</span></div>
+            <div class="mail-row"><b>Question about delivery times</b><p>Reply drafted from your own documents</p><span class="status status--ok">Drafted</span></div>
+            <div class="mail-row"><b>Refund request, reason unclear</b><p>Waiting for you to approve or edit</p><span class="status status--hold">Held for you</span></div>
+            <div class="mail-row"><b>Message with a card number</b><p>Card number never stored or repeated</p><span class="status status--block">Blocked</span></div>
+            <p class="mail-mock__note">Example inbox, for illustration</p>
+          </div></div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-shopify" aria-labelledby="tab-shopify" tabindex="0" hidden>
+        <div>
+          <h3>Shopify order lookup</h3>
+          <p class="panel__text">When a customer asks where their order is, the assistant reads the status from your Shopify store and tells them. It can look, but it cannot change anything.</p>
+          <ul class="checks"><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Reads order status from Shopify</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Read only, it never edits an order</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Works inside your WhatsApp chat</li><li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Hands the chat to you when it should</li></ul>
+          <button type="button" class="text-link" data-video="shopify">Watch the Shopify demo &rarr;</button>
+        </div>
+        <div><button type="button" class="video-card video-card--panel" data-video="shopify" aria-label="Play video: Shopify order lookup on WhatsApp, recorded demo"><img src="demo-shopify.jpg" alt="" loading="lazy" decoding="async"><span class="play-dot" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-play"></use></svg></span><span class="video-card__label">Shopify order lookup on WhatsApp, recorded demo</span></button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FRONT DESK -->
+  <section class="section desk on-dark" aria-labelledby="desk-title">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <p class="eyebrow">A night at your front desk</p>
+        <h2 class="section-title" id="desk-title">What your assistant handles while you sleep</h2>
+      </div>
+      <div class="dash">
+        <div class="dash__bar">
+          <span class="dash__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <p class="dash__title">Your front desk &middot; example evening</p>
+          <span class="live">Live</span>
+        </div>
+        <div class="dash__body">
+          <div>
+            <p class="dash__label">CONVERSATIONS</p>
+            <ul>
+            <li class="convo"><span class="convo__ch">Phone</span><div><p class="convo__ask">Caller wants a table for Friday</p><p class="convo__res">Booked into your Google Sheet</p></div></li>
+            <li class="convo"><span class="convo__ch">WhatsApp</span><div><p class="convo__ask">&ldquo;Where is my order?&rdquo;</p><p class="convo__res">Order status read from Shopify</p></div></li>
+            <li class="convo"><span class="convo__ch">Website</span><div><p class="convo__ask">Question about your prices</p><p class="convo__res">Answered from your own documents</p></div></li>
+            <li class="convo"><span class="convo__ch">Email</span><div><p class="convo__ask">Refund request with an unclear reason</p><p class="convo__res convo__res--hold">Draft held for your approval</p></div></li>
+            <li class="convo"><span class="convo__ch">WhatsApp</span><div><p class="convo__ask">Message containing a card number</p><p class="convo__res convo__res--block">Blocked, never stored or repeated</p></div></li>
+            </ul>
+          </div>
+          <div>
+            <p class="dash__label">BEFORE IT GOES LIVE</p>
+            <ul class="gates">
+              <li class="gate"><svg class="gate__icon" aria-hidden="true"><use href="#i-test"></use></svg><div><h3>Tested</h3><p>Over 1,500 automated tests, none failing</p></div></li>
+              <li class="gate"><svg class="gate__icon" aria-hidden="true"><use href="#i-shield"></use></svg><div><h3>Attacked</h3><p>Prompt-injection and data-leak tests</p></div></li>
+              <li class="gate"><svg class="gate__icon" aria-hidden="true"><use href="#i-eye"></use></svg><div><h3>Watched</h3><p>Every answer, delay and cost logged</p></div></li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== 5. WHAT I SET UP FOR YOU ===================== -->
-  <section class="nx-sec nx-sec--light" id="services">
-    <div class="nx-wrap">
-      <h2 class="nx-h2">What I set up for you</h2>
-      <p class="nx-lead">One revenue recovery system with three doors: phone, messages, email.</p>
-      <div class="nx-grid nx-grid--3">
-        <article class="nx-card">
-          <p class="nx-card__tag">Phone</p>
-          <h3>Every call answered</h3>
-          <ul class="nx-ticks">
-            <li>Picks up when you can&rsquo;t, day and night.</li>
-            <li>Answers hours, prices and location.</li>
-            <li>Checks free slots and books the visit in your Google Sheet.</li>
-            <li>Logs every call.</li>
+  <!-- 5. WITHOUT / WITH -->
+  <section class="section section--pale" aria-labelledby="compare-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title" id="compare-title">What changes for you</h2>
+        <p class="section-sub">Same business, same staff. The difference is who picks up when you cannot.</p>
+      </div>
+      <div class="compare">
+        <div class="compare__card compare__card--without">
+          <h3>Without an assistant</h3>
+          <ul>
+            <li><svg class="cross" aria-hidden="true"><use href="#i-x"></use></svg>Calls after closing go to voicemail</li>
+            <li><svg class="cross" aria-hidden="true"><use href="#i-x"></use></svg>WhatsApp messages wait until morning</li>
+            <li><svg class="cross" aria-hidden="true"><use href="#i-x"></use></svg>You type the same answers again and again</li>
+            <li><svg class="cross" aria-hidden="true"><use href="#i-x"></use></svg>Nobody knows what was said or promised</li>
           </ul>
-          <div class="nx-card__cta"><button type="button" class="nx-btn nx-btn--voice" data-open-modal="voice-modal" aria-label="Watch the Automated Call Agent demo video"><span aria-hidden="true">&#9654;</span> Automated Call Agent</button></div>
-        </article>
-        <article class="nx-card">
-          <p class="nx-card__tag">Messages</p>
-          <h3>Every message answered</h3>
-          <ul class="nx-ticks">
-            <li>Replies on WhatsApp and your website, in your words.</li>
-            <li>Answers only from your documents. If it can&rsquo;t find the answer, it says so and hands over to you.</li>
-            <li>Takes the booking or order and logs it.</li>
-            <li>Looks up Shopify orders (read only).</li>
+        </div>
+        <div class="compare__card compare__card--with">
+          <h3>With your assistant</h3>
+          <ul>
+            <li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Every call answered, day and night</li>
+            <li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Bookings land in your Google Sheet</li>
+            <li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Unclear emails wait for your approval</li>
+            <li><span class="tick" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></span>Every answer is logged and reviewable</li>
           </ul>
-          <div class="nx-card__cta"><button type="button" class="nx-btn nx-btn--wa" data-open-modal="wa-modal" aria-label="Watch the WhatsApp Bot demo video"><span aria-hidden="true">&#9654;</span> WhatsApp Bot</button></div>
-        </article>
-        <article class="nx-card">
-          <p class="nx-card__tag">Email</p>
-          <h3>Every email handled, nothing sent unchecked</h3>
-          <ul class="nx-ticks">
-            <li>Drafts a reply to each email.</li>
-            <li>Holds anything unclear for your approval.</li>
-            <li>Blocks card numbers, unknown phone numbers and made-up order IDs before a reply leaves.</li>
-          </ul>
-        </article>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== 6. BUILT LIKE SOFTWARE ===================== -->
-  <section class="nx-sec nx-sec--dark" id="quality">
-    <div class="nx-wrap">
-      <h2 class="nx-h2">Built like software, not like a demo</h2>
-      <p class="nx-lead">Every assistant is tested before launch, attacked before launch and watched after launch.</p>
-      <div class="nx-hbadges">
-        <span class="nx-hbadge nx-hb--green"><i></i><b>TESTED</b>(pytest)</span>
-        <span class="nx-hbadge nx-hb--orange"><i></i><b>ATTACKED</b>(OWASP)</span>
-        <span class="nx-hbadge nx-hb--cyan"><i></i><b>WATCHED</b>(PostgreSQL logs)</span>
+  <!-- 7. RESULTS -->
+  <section class="section section--pale" aria-labelledby="results-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title" id="results-title">Built like software, not a toy</h2>
+        <p class="section-sub">Results from my Filings Analyst project, where every answer cites the filing and page it came from.</p>
       </div>
-      <ul class="nx-ticks nx-ticks--big nx-ticks--c">
-        <li class="nx-hb--green"><strong>Grounded RAG.</strong> Answers only from your documents, with page citations. No source, no answer.</li>
-        <li class="nx-hb--green"><strong>Tested with pytest.</strong> A scored evaluation set and regression tests, so no change breaks it quietly.</li>
-        <li class="nx-hb--orange"><strong>Attacked before launch.</strong> Prompt-injection and data-leak tests, mapped to the OWASP LLM Top 10.</li>
-        <li class="nx-hb--cyan"><strong>Watched after launch.</strong> Every answer, latency and cost logged to PostgreSQL, with alerts.</li>
-        <li class="nx-hb--orange"><strong>Guardrails and human approval.</strong> Card numbers, unknown phone numbers and made-up order IDs are blocked before a reply leaves.</li>
+      <ul class="stats">
+        <li class="stat"><b>1,500+</b><span>automated tests, none failing</span></li>
+        <li class="stat stat--orange"><b>74 / 75</b><span>test answers backed by the source text</span></li>
+        <li class="stat"><b>0</b><span>attack messages got through with the guards on</span></li>
       </ul>
     </div>
   </section>
 
-  <!-- ===================== 7. SEE IT ANSWER A REAL MESSAGE ===================== -->
-  <section class="nx-sec nx-sec--light" id="demos">
-    <div class="nx-wrap">
-      <h2 class="nx-h2">See it answer a real message</h2>
-      <p class="nx-lead">Demos on made-up businesses. Watch a short video, try a live chat, or send the demo bot a message on WhatsApp.</p>
-      <div class="nx-grid nx-grid--3">
-        <article class="nx-card nx-demo">
-          <p class="nx-card__tag">Video</p>
-          <p class="nx-demo__title">Shopify order lookup</p>
-          <p class="nx-demo__text">A customer asks where their order is. The assistant looks it up in the shop (read only) and replies.</p>
-          <button type="button" class="nx-btn nx-btn--outline" data-open-modal="shopify-modal">Watch the video</button>
-        </article>
-        <article class="nx-card nx-demo">
-          <p class="nx-card__tag">Video</p>
-          <p class="nx-demo__title">WhatsApp assistant</p>
-          <p class="nx-demo__text">A customer messages at night. It answers from the business&rsquo;s own documents and takes the booking.</p>
-          <button type="button" class="nx-btn nx-btn--outline" data-open-modal="wa-modal">Watch the video</button>
-        </article>
-        <article class="nx-card nx-demo">
-          <p class="nx-card__tag">Video</p>
-          <p class="nx-demo__title">Phone receptionist</p>
-          <p class="nx-demo__text">It picks up a call the owner can&rsquo;t take, checks free slots and books the visit in a Google Sheet.</p>
-          <button type="button" class="nx-btn nx-btn--outline" data-open-modal="voice-modal">Watch the video</button>
-        </article>
-        <article class="nx-card nx-demo">
-          <p class="nx-card__tag">Live chat</p>
-          <p class="nx-demo__title">Gym coaching chat</p>
-          <p class="nx-demo__text">Ask a training question. It answers only from its own knowledge base.</p>
-          <a class="nx-btn nx-btn--outline" href="https://huggingface.co/spaces/AffanAIEngr/RAG" target="_blank" rel="noopener">Open the live chat</a>
-        </article>
-        <article class="nx-card nx-demo">
-          <p class="nx-card__tag">Live chat</p>
-          <p class="nx-demo__title">Fitness Q and A chat</p>
-          <p class="nx-demo__text">A gym front desk that answers fitness questions from the gym&rsquo;s own documents.</p>
-          <a class="nx-btn nx-btn--outline" href="https://onlinefitness.streamlit.app/" target="_blank" rel="noopener">Open the live chat</a>
-        </article>
-        <article class="nx-card nx-demo">
-          <p class="nx-card__tag">WhatsApp</p>
-          <p class="nx-demo__title">WhatsApp demo bot</p>
-          <p class="nx-demo__text">Send it a message and watch it reply. This is the demo number (+92 337 3978362), not my own. To reach me, use &ldquo;Message me on WhatsApp&rdquo;.</p>
-          <a class="nx-btn nx-btn--wa" href="https://wa.me/923373978362" target="_blank" rel="noopener"><svg class="nx-ic" aria-hidden="true" focusable="false"><use href="#ic-wa-mono"></use></svg>Try the demo bot</a>
-        </article>
+  <!-- 8. FOUR CHECKS -->
+  <section class="section safety" aria-labelledby="safety-title">
+    <div class="wrap">
+      <p class="eyebrow">How I keep it safe</p>
+      <h2 class="section-title" id="safety-title">Four checks before a customer ever talks to it.</h2>
+      <ol class="four">
+        <li><span class="four__n">01</span><h3>Grounded</h3><p>It answers from your own documents and shows where each answer came from.</p></li>
+        <li><span class="four__n">02</span><h3>Tested</h3><p>A scored set of real questions is re-run after every change.</p></li>
+        <li><span class="four__n">03</span><h3>Attacked</h3><p>Prompt-injection and data-leak tests, mapped to the OWASP LLM Top 10.</p></li>
+        <li><span class="four__n">04</span><h3>Watched</h3><p>Every answer, delay and cost is logged, with alerts when something looks off.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 9. SELECTED WORK -->
+  <section class="section section--line work" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <p class="eyebrow">Selected work</p>
+      <h2 class="section-title" id="work-title">Projects I have built and tested</h2>
+      <div class="work-table">
+        <div class="work-row work-row--head" aria-hidden="true"><span>Project</span><span>What it does</span><span>Built with</span><span></span></div>
+        <a class="work-row" href="https://github.com/Affandatasci/filings-analyst" target="_blank" rel="noopener"><span class="work-row__name">Filings Analyst</span><span class="work-row__what">Answers questions on 37 real company filings and cites the filing and page.</span><span class="work-row__stack">RAG, pytest, OWASP, PostgreSQL</span><svg class="work-row__go" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        <a class="work-row" href="#demos" data-video="voice"><span class="work-row__name">Phone receptionist</span><span class="work-row__what">Takes calls, answers questions and books into a sheet.</span><span class="work-row__stack">Vapi, Flask, Google Sheets</span><svg class="work-row__go" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        <a class="work-row" href="#demos" data-video="whatsapp"><span class="work-row__name">WhatsApp &amp; Shopify assistant</span><span class="work-row__what">Answers customers and looks up their order status.</span><span class="work-row__stack">WhatsApp Cloud API, Shopify, Groq</span><svg class="work-row__go" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        <a class="work-row" href="case-study-email-agent.html"><span class="work-row__name">Email Automation Agent</span><span class="work-row__what">Reads, sorts and drafts replies, with a human review queue.</span><span class="work-row__stack">Gmail API, LangGraph, SQLAlchemy</span><svg class="work-row__go" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        <a class="work-row" href="case-study-forge-rag.html"><span class="work-row__name">Forge Physique RAG</span><span class="work-row__what">Fitness Q and A with hybrid search, reranking and a cache.</span><span class="work-row__stack">LangGraph, Qdrant, Groq</span><svg class="work-row__go" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
       </div>
     </div>
   </section>
 
-  <!-- ===================== 8. PROJECTS YOU CAN OPEN AND TEST ===================== -->
-  <section class="nx-sec nx-sec--light" id="work">
-    <div class="nx-wrap">
-      <h2 class="nx-h2">Projects you can open and test</h2>
-      <p class="nx-lead">Each one is built, tested and written up. The first one comes with its numbers.</p>
-
-      <article class="nx-card nx-feature">
-        <div class="nx-feature__main">
-          <p class="nx-status">Built, tested, measured</p>
-          <h3>Filings Analyst</h3>
-          <p class="nx-feature__text">Answers questions about 37 real SEC filings and cites the filing and page for every answer. Built to be measured, attacked and watched, not just demoed.</p>
-          <p class="nx-tags"><span>RAG</span><span>pytest</span><span>OWASP</span><span>PostgreSQL</span><span>Claude</span></p>
-          <a class="nx-btn nx-btn--outline" href="https://github.com/Affandatasci/filings-analyst" target="_blank" rel="noopener">Read the results on GitHub</a>
-        </div>
-      </article>
-
-      <div class="nx-grid nx-grid--3 nx-projects">
-        <article class="nx-card">
-          <p class="nx-status">Built, demo video</p>
-          <h3>Phone receptionist</h3>
-          <p class="nx-card__text">Picks up calls the owner can&rsquo;t take, checks free slots and books them in a Google Sheet.</p>
-          <p class="nx-tags"><span>Vapi</span><span>Flask</span><span>Google Sheets</span></p>
-          <button type="button" class="nx-link" data-open-modal="voice-modal">Watch the video &rarr;</button>
-        </article>
-        <article class="nx-card">
-          <p class="nx-status">Built, live demo number</p>
-          <h3>WhatsApp and Shopify assistant</h3>
-          <p class="nx-card__text">Runs on a real WhatsApp business number. Answers from the shop&rsquo;s documents and looks up Shopify orders (read only).</p>
-          <p class="nx-tags"><span>Meta WhatsApp Cloud API</span><span>Shopify API</span><span>Groq</span></p>
-          <a class="nx-link" href="https://wa.me/923373978362" target="_blank" rel="noopener">Try the demo bot &rarr;</a>
-        </article>
-        <article class="nx-card">
-          <p class="nx-status">Built &amp; tested</p>
-          <h3>Email Automation Agent</h3>
-          <p class="nx-card__text">Classifies incoming mail, drafts replies with an LLM, and holds anything uncertain for human approval before it sends. Cost tracking, retry logic and a review dashboard included.</p>
-          <p class="nx-tags"><span>Gmail API</span><span>LangGraph</span><span>SQLAlchemy</span></p>
-          <a class="nx-link" href="case-study-email-agent.html">Read the case study &rarr;</a>
-        </article>
-        <article class="nx-card">
-          <p class="nx-status">Built &amp; tested</p>
-          <h3>Forge Physique RAG</h3>
-          <p class="nx-card__text">Dense vector search plus BM25 fused with RRF, reranked, answering only from its own knowledge base. LangGraph adds a self-correction loop for harder questions.</p>
-          <p class="nx-tags"><span>LangGraph</span><span>Qdrant</span><span>RAG</span></p>
-          <a class="nx-link" href="case-study-forge-rag.html">Read the case study &rarr;</a>
-        </article>
+  <!-- 10. LIVE IN FOUR STEPS -->
+  <section class="section section--pale" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <h2 class="section-title" id="steps-title">Live in four steps</h2>
+      </div>
+      <div class="steps-wrap">
+      <span class="steps-line" aria-hidden="true"></span>
+      <ol class="steps">
+        <li><span class="steps__n">1</span><h3>You send</h3><p>one real customer message</p></li>
+        <li><span class="steps__n">2</span><h3>I reply</h3><p>with how the assistant would answer</p></li>
+        <li><span class="steps__n">3</span><h3>I build</h3><p>on your documents, then test and attack it</p></li>
+        <li><span class="steps__n">4</span><h3>It goes live</h3><p>and every answer is watched</p></li>
+      </ol>
       </div>
     </div>
   </section>
 
-  <!-- ===================== 9. WHAT IS UNDER THE HOOD ===================== -->
-  <section class="nx-sec nx-sec--dark" id="skills">
-    <div class="nx-wrap">
-      <h2 class="nx-h2">What is under the hood</h2>
-      <p class="nx-lead">The tools I use today to build, test, secure and watch every assistant.</p>
-      <div class="nx-grid nx-grid--3 nx-stack">
-        <div class="nx-group">
-          <h3>Build</h3>
-          <p class="nx-chips"><span class="nx-chip">Python</span><span class="nx-chip">RAG</span><span class="nx-chip">LangGraph</span><span class="nx-chip">LangChain</span><span class="nx-chip">Qdrant</span><span class="nx-chip">PostgreSQL (Supabase)</span><span class="nx-chip">SQLAlchemy</span><span class="nx-chip">FastAPI</span><span class="nx-chip">n8n</span></p>
-        </div>
-        <div class="nx-group">
-          <h3>Test</h3>
-          <p class="nx-chips"><span class="nx-chip">pytest</span><span class="nx-chip">scored question sets</span><span class="nx-chip">LLM judge</span></p>
-        </div>
-        <div class="nx-group">
-          <h3>Secure</h3>
-          <p class="nx-chips"><span class="nx-chip">prompt-injection tests</span><span class="nx-chip">OWASP LLM Top 10</span><span class="nx-chip">guardrails</span><span class="nx-chip">personal data masking</span></p>
-        </div>
-        <div class="nx-group">
-          <h3>Watch</h3>
-          <p class="nx-chips"><span class="nx-chip">LangSmith</span><span class="nx-chip">PostgreSQL logs</span><span class="nx-chip">cost ledger</span><span class="nx-chip">alerts</span></p>
-        </div>
-        <div class="nx-group">
-          <h3>Channels</h3>
-          <p class="nx-chips"><span class="nx-chip">Meta WhatsApp Cloud API</span><span class="nx-chip">Gmail API</span><span class="nx-chip">Shopify API</span><span class="nx-chip">Vapi</span><span class="nx-chip">Google Sheets</span></p>
-        </div>
-        <div class="nx-group">
-          <h3>Models</h3>
-          <p class="nx-chips"><span class="nx-chip">Claude</span><span class="nx-chip">Groq</span><span class="nx-chip">Gemini</span></p>
-        </div>
+  <!-- 11. FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <div>
+        <h2 class="section-title" id="faq-title">Questions owners ask</h2>
+        <p class="section-sub">Still unsure? <a href="https://wa.me/923242639275" target="_blank" rel="noopener">Send me a message</a> and I'll answer it straight.</p>
+      </div>
+      <div class="faq__list">
+        <details open><summary>Will it make things up?</summary><p>No. It answers only from the documents you give it, and when it is not sure it hands the conversation to you.</p></details>
+        <details><summary>What happens to card numbers and private details?</summary><p>The email assistant blocks card numbers, unknown phone numbers and made-up order IDs, and private details are masked before anything is logged.</p></details>
+        <details><summary>Can it book appointments for me?</summary><p>Yes. The phone receptionist books appointments into your Google Sheet, and the WhatsApp and website assistant takes bookings and orders in the chat.</p></details>
+        <details><summary>Do I have to switch apps?</summary><p>No. It works in the phone line, WhatsApp, website chat and email you already use, and bookings go into Google Sheets.</p></details>
+        <details><summary>How do we start?</summary><p>Send me one real customer message and I'll show you how the reply would look. If it's not a good fit, I'll tell you.</p></details>
       </div>
     </div>
   </section>
 
-  <!-- ===================== 10. CONTACT ===================== -->
-  <section class="nx-sec nx-sec--dark" id="contact">
-    <div class="nx-wrap">
-      <h2 class="nx-h2">Let&rsquo;s make sure the next call gets answered.</h2>
-      <p class="nx-lead">Open to freelance work. Send me one real customer message and I&rsquo;ll show you how the reply would look. If it&rsquo;s not a good fit, I&rsquo;ll tell you.</p>
-      <div class="nx-actions">
-        <a class="nx-btn nx-btn--solid" href="https://wa.me/923242639275" target="_blank" rel="noopener"><svg class="nx-ic" aria-hidden="true" focusable="false"><use href="#ic-wa-mono"></use></svg>Message me on WhatsApp</a>
-        <a class="nx-btn nx-btn--outline" href="mailto:affan@affankhan.net">Email me</a>
-        <a class="nx-btn nx-btn--outline" href="/Affan_Ahmed_Khan_Resume.pdf" target="_blank" rel="noopener">View CV</a>
+  <!-- 12. CONTACT -->
+  <section class="cta" id="contact" aria-labelledby="contact-title">
+    <div class="wrap cta__grid">
+      <div>
+        <h2 id="contact-title">Your next customer is messaging right now.</h2>
+        <p>Send me one of their real messages. I'll show you the reply your assistant would give.</p>
       </div>
-      <p class="nx-links">
-        <a href="https://github.com/Affandatasci" target="_blank" rel="noopener">GitHub &nearr;</a>
-        <a href="https://www.linkedin.com/in/affan-ahmed-mech22-ai-26-ned/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
-        <a href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener">Fiverr &nearr;</a>
-        <a href="https://www.upwork.com/freelancers/~0129cefe25dc1be5de" target="_blank" rel="noopener">Upwork &nearr;</a>
-      </p>
-      <dl class="nx-facts">
-        <div><dt>Name</dt><dd>Affan Ahmed Khan</dd></div>
-        <div><dt>Based</dt><dd>Karachi, Pakistan</dd></div>
-        <div><dt>Status</dt><dd>Available for freelance work</dd></div>
-        <div><dt>Contact</dt><dd>affan@affankhan.net</dd></div>
-      </dl>
+      <div class="cta__buttons">
+        <a class="btn btn--navy" href="https://wa.me/923242639275" target="_blank" rel="noopener" data-track="cta_whatsapp"><svg class="i" aria-hidden="true"><use href="#i-wa"></use></svg> Message me on WhatsApp</a>
+        <a class="btn btn--line-white" href="mailto:affan@affankhan.net" data-track="cta_email"><svg class="i" aria-hidden="true"><use href="#i-mail"></use></svg> affan@affankhan.net</a>
+      </div>
     </div>
   </section>
-
-  <!-- ===================== DEMO VIDEO WINDOWS ===================== -->
-  <div id="shopify-modal" class="nx-modal" role="dialog" aria-modal="true" aria-label="Shopify order lookup video">
-    <div class="nx-modal__box" style="--nx-arn: 1.5417"><button type="button" class="nx-modal__close" aria-label="Close video">&times;</button><div class="nx-vid"><video controls playsinline preload="none" poster="demo-shopify.jpg" src="demo-shopify.mp4"></video><div class="nx-vid__load" role="status"><span class="nx-spin" aria-hidden="true"></span><span class="nx-vid__msg">Loading video...</span></div></div></div>
-  </div>
-  <div id="wa-modal" class="nx-modal" role="dialog" aria-modal="true" aria-label="WhatsApp assistant video">
-    <div class="nx-modal__box" style="--nx-arn: 1.3972"><button type="button" class="nx-modal__close" aria-label="Close video">&times;</button><div class="nx-vid"><video controls playsinline preload="none" poster="demo-whatsapp.jpg" src="demo-whatsapp.mp4"></video><div class="nx-vid__load" role="status"><span class="nx-spin" aria-hidden="true"></span><span class="nx-vid__msg">Loading video...</span></div></div></div>
-  </div>
-  <div id="voice-modal" class="nx-modal" role="dialog" aria-modal="true" aria-label="Phone receptionist video">
-    <div class="nx-modal__box" style="--nx-arn: 0.5581"><button type="button" class="nx-modal__close" aria-label="Close video">&times;</button><div class="nx-vid"><video controls playsinline preload="none" poster="demo-voice.jpg" src="demo-voice.mp4"></video><div class="nx-vid__load" role="status"><span class="nx-spin" aria-hidden="true"></span><span class="nx-vid__msg">Loading video...</span></div></div></div>
-  </div>
-  <script>
-    (function () {
-      var names = { 'shopify-modal': 'start_project', 'wa-modal': 'whatsapp_demo', 'voice-modal': 'voice_demo' };
-      var saveData = !!(navigator.connection && navigator.connection.saveData);
-
-      function box(v) { return v.closest ? v.closest('.nx-vid') : null; }
-      function setLoading(v, on) {
-        var b = box(v);
-        if (!b) return;
-        if (on) b.classList.remove('is-error');
-        b.classList.toggle('is-loading', on);
-      }
-      /* start fetching a video a little early (the files are small, so this is cheap) */
-      function warm(v) {
-        if (!v || v.__warm || !v.paused || v.readyState > 0) return;
-        v.__warm = true;
-        v.preload = 'auto';
-        try { v.load(); } catch (e) {}
-      }
-      /* the cover picture stays up and a spinner shows until the first picture is ready */
-      function wire(v) {
-        if (v.__wired) return;
-        v.__wired = true;
-        var b = box(v), msg = b && b.querySelector('.nx-vid__msg');
-        v.addEventListener('playing', function () { setLoading(v, false); if (b) b.classList.add('is-started'); });
-        v.addEventListener('waiting', function () { if (!v.paused) setLoading(v, true); });
-        v.addEventListener('error', function () {
-          if (!b) return;
-          b.classList.remove('is-loading');
-          b.classList.add('is-error');
-          if (msg) msg.textContent = 'This video could not load. Please refresh the page.';
-        });
-      }
-      function startPlay(v) {
-        wire(v);
-        v.preload = 'auto';
-        setLoading(v, true);
-        var p = v.play();
-        if (p && p.catch) p.catch(function () { setLoading(v, false); });
-      }
-
-      function openModal(id) {
-        var m = document.getElementById(id);
-        if (!m) return;
-        m.style.display = 'flex';
-        var v = m.querySelector('video');
-        if (v) startPlay(v);
-        if (window.gtag) { try { gtag('event', 'cta_click', { button: names[id] || id }); } catch (e) {} }
-      }
-      function closeModal(m) {
-        m.style.display = 'none';
-        var v = m.querySelector('video');
-        if (v) v.pause();
-      }
-      document.addEventListener('click', function (e) {
-        var t = e.target.closest ? e.target.closest('[data-open-modal]') : null;
-        if (t) { e.preventDefault(); openModal(t.getAttribute('data-open-modal')); return; }
-        var m = e.target.closest ? e.target.closest('.nx-modal') : null;
-        if (m && (e.target === m || e.target.closest('.nx-modal__close'))) closeModal(m);
-      });
-      document.addEventListener('keydown', function (e) {
-        if (e.key !== 'Escape') return;
-        var all = document.querySelectorAll('.nx-modal');
-        for (var i = 0; i < all.length; i++) { if (all[i].style.display === 'flex') closeModal(all[i]); }
-      });
-
-      /* extras (if one of these fails, the videos still open and play) */
-      try {
-        /* intro video in the About section: big play button, starts loading when it is near the screen */
-        var aboutBox = document.querySelector('.nx-about__media .nx-vid');
-        var av = aboutBox && aboutBox.querySelector('video');
-        var ab = aboutBox && aboutBox.querySelector('.nx-vid__play');
-        if (av && ab) {
-          wire(av);
-          av.addEventListener('playing', function () { av.controls = true; });
-          ab.addEventListener('click', function () { startPlay(av); });
-          ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) {
-            ab.addEventListener(ev, function () { warm(av); }, { passive: true });
-          });
-          av.controls = false;
-          aboutBox.classList.add('nx-vid--js');
-          if ('IntersectionObserver' in window && !saveData) {
-            var io = new IntersectionObserver(function (list) {
-              if (list[0] && list[0].isIntersecting) { warm(av); io.disconnect(); }
-            }, { rootMargin: '600px 0px' });
-            io.observe(aboutBox);
-          }
-        }
-      } catch (e) {}
-      try {
-        /* demo videos: start fetching as soon as the visitor points at or touches a Watch button */
-        var openers = document.querySelectorAll('[data-open-modal]');
-        for (var i = 0; i < openers.length; i++) {
-          (function (el) {
-            function go() {
-              var m = document.getElementById(el.getAttribute('data-open-modal'));
-              var v = m && m.querySelector('video');
-              if (v) warm(v);
-            }
-            ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) {
-              el.addEventListener(ev, go, { passive: true });
-            });
-          })(openers[i]);
-        }
-      } catch (e) {}
-    })();
-  </script>
-
-  <script>
-    (function () {
-      var hero = document.getElementById('top');
-      var rail = hero && hero.querySelector('.nx-rail');
-      var h1 = hero && hero.querySelector('.nx-h1');
-      var rate = hero && hero.querySelector('.nx-rating');
-      function fit() {
-        if (!rail || !h1 || !rate || getComputedStyle(rail).display === 'none') return;
-        var a = rail.querySelector('a');
-        if (!a) return;
-        rail.style.transform = 'none';
-        var full = rail.offsetHeight, ah = a.offsetHeight, top0 = hero.getBoundingClientRect().top;
-        var lh = parseFloat(getComputedStyle(h1).lineHeight) || h1.offsetHeight / 3;
-        var c1 = h1.getBoundingClientRect().top - top0 + lh / 2;
-        var b2 = rate.getBoundingClientRect().bottom - top0;
-        var k = Math.min(1, Math.max(0.5, (b2 - c1) / (full - ah / 2)));
-        rail.style.transform = 'scale(' + k + ')';
-        rail.style.top = (c1 - ah * k / 2) + 'px';
-      }
-      fit();
-      window.addEventListener('load', fit);
-      window.addEventListener('resize', fit);
-      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
-      if (window.ResizeObserver && hero) new ResizeObserver(fit).observe(hero);
-    })();
-  </script>
-
-  <script>
-    /* The empty space under the "5.0 rating" line is 5 times what it was in the last version (distance from the rating line to the first button),
-       but never more than 2.5 screens (only huge monitors reach that). EXTRA is the 46px of space added on page 1 in this version. The top padding of page 2 is read from the page. */
-    (function () {
-      var hero = document.getElementById('top');
-      var rate = hero && hero.querySelector('.nx-rating');
-      if (!hero || !rate) return;
-      var p2 = document.getElementById('proof');
-      var X = 1.5, CAP = 0.75, EXTRA = -8, MIN = 64, last = -1;
-      var probe = document.createElement('div');
-      probe.setAttribute('aria-hidden', 'true');
-      probe.style.cssText = 'position:fixed;left:0;top:0;width:0;height:100svh;visibility:hidden;pointer-events:none';
-      document.body.appendChild(probe);
-      function gap() {
-        var vh = probe.offsetHeight || window.innerHeight;
-        var r = rate.getBoundingClientRect().bottom - hero.getBoundingClientRect().top;
-        var below = (p2 && parseFloat(getComputedStyle(p2).paddingTop)) || 64;
-        var h1 = hero.querySelector('.nx-h1'), was = Math.min(64, Math.max(38.4, window.innerWidth * 0.046));
-        var before = Math.max(vh - (r - EXTRA - (parseFloat(getComputedStyle(h1).fontSize) - was) * 3.24), MIN) + below;
-        var pb = Math.round(Math.max(Math.min(X * before, CAP * vh), MIN));
-        if (pb !== last) { last = pb; hero.style.setProperty('--nx-hero-pb', pb + 'px'); }
-      }
-      gap();
-      window.addEventListener('load', gap);
-      window.addEventListener('resize', gap);
-      if (document.fonts && document.fonts.ready) document.fonts.ready.then(gap);
-      if (window.ResizeObserver) new ResizeObserver(gap).observe(hero);
-    })();
-  </script>
-
 </main>
 
 <footer class="site-footer">
-  <div id="social-bar" role="group" aria-label="Contact links"><a class="sb-fiverr" href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener" title="Fiverr" aria-label="Fiverr"><svg aria-hidden="true" focusable="false"><use href="#ic-fiverr"></use></svg></a><a class="sb-upwork" href="https://www.upwork.com/freelancers/~0129cefe25dc1be5de" target="_blank" rel="noopener" title="Upwork" aria-label="Upwork"><svg aria-hidden="true" focusable="false"><use href="#ic-upwork"></use></svg></a><a class="sb-wa" href="https://wa.me/923242639275" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><svg aria-hidden="true" focusable="false"><use href="#ic-wa"></use></svg></a><a class="sb-email" href="mailto:affan@affankhan.net" title="Email" aria-label="Email"><svg aria-hidden="true" focusable="false"><use href="#ic-email"></use></svg></a><a class="sb-gh" href="https://github.com/Affandatasci" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" focusable="false"><use href="#ic-gh"></use></svg></a><a class="sb-li" href="https://www.linkedin.com/in/affan-ahmed-mech22-ai-26-ned/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg aria-hidden="true" focusable="false"><use href="#ic-li"></use></svg></a><a class="sb-ig" href="https://www.instagram.com/affanned1999/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg aria-hidden="true" focusable="false"><use href="#ic-ig"></use></svg></a><a class="sb-fb" href="https://www.facebook.com/groups/704122694970810" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg aria-hidden="true" focusable="false"><use href="#ic-fb"></use></svg></a></div>
   <div class="wrap">
-    <p>&copy; <span id="year">2026</span> Affan Ahmed Khan</p>
-    <p>AI chatbots for WhatsApp, email and Shopify.</p>
+    <div class="footer__top">
+      <div>
+        <a class="brand" href="#top" aria-label="Affan Ahmed Khan, home">
+          <span class="brand__mark" aria-hidden="true">A<img src="affan-photo.jpg" alt="" width="44" height="44" onerror="this.remove()"></span>
+          <span class="brand__text"><span class="brand__name">Affan Ahmed Khan</span><span class="brand__role">MS in AI &middot; AI engineer</span></span>
+        </a>
+        <p class="footer__meta">Affan Ahmed Khan &middot; MS in AI, NED University &middot; Karachi</p>
+      </div>
+      <nav class="footer__links" aria-label="Profiles"><a href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener">Fiverr</a><a href="https://www.upwork.com/freelancers/~0129cefe25dc1be5de" target="_blank" rel="noopener">Upwork</a><a href="https://www.linkedin.com/in/affan-ahmed-mech22-ai-26-ned/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Affandatasci" target="_blank" rel="noopener">GitHub</a><a href="https://www.youtube.com/@Affan_Agentic_AI" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/affanned1999/" target="_blank" rel="noopener">Instagram</a><a href="Affan_Ahmed_Khan_Resume.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; (PDF)</a></nav>
+    </div>
+    <p class="footer__bottom">&copy; <span id="year">2026</span> Affan Ahmed Khan. Available for freelance work.</p>
   </div>
 </footer>
 
-<script src="script.js"></script>
-
-<!-- ===================== CHAT WIDGET ===================== -->
-<style>
-/* #chat-bubble { position:fixed; right:300px; top:65%; transform:translateY(-50%); z-index:9999; } */
-#chat-toggle {
-  height:54px; padding:0 20px; border-radius:30px; background:#0C2036; border:1px solid rgba(194,70,31,0.4);
-  cursor:pointer; display:flex; align-items:center; gap:10px;
-  box-shadow:0 4px 20px rgba(12,32,54,0.5); transition:transform 0.2s, box-shadow 0.2s;
-  white-space:nowrap;
-}
-#chat-toggle:hover { transform:translateY(-2px); box-shadow:0 6px 24px rgba(12,32,54,0.7); border-color:rgba(194,70,31,0.7); }
-#chat-toggle .ct-label {
-  color:#fff; font-family:'IBM Plex Sans',sans-serif;
-  font-size:1rem; font-weight:700; letter-spacing:0.01em;
-}
-#chat-box {
-  position:absolute; right: 16px;
-top: 50%;
-transform: translateY(-50%); width:320px;
-  background:#0C2036; border:1px solid rgba(255,255,255,0.1);
-  border-radius:8px; overflow:hidden; box-shadow:0 8px 32px rgba(0,0,0,0.45);
-  display:none; flex-direction:column;
-}
-#chat-box.open { display:flex; }
-#chat-head {
-  background:#0a1b2e; padding:14px 16px; display:flex;
-  align-items:center; justify-content:space-between;
-  border-bottom:1px solid rgba(255,255,255,0.08);
-}
-#chat-head span { color:#E4ECF3; font-family:'IBM Plex Sans',sans-serif; font-size:0.9rem; font-weight:600; }
-#chat-head small { color:#7a9ab5; font-size:0.75rem; display:block; margin-top:2px; }
-#chat-close { background:none; border:none; color:#7a9ab5; font-size:1.3rem; cursor:pointer; line-height:1; padding:0; }
-#chat-close:hover { color:#E4ECF3; }
-#chat-msgs {
-  flex:1; padding:16px; overflow-y:auto; max-height:280px;
-  display:flex; flex-direction:column; gap:10px;
-}
-.msg { font-family:'IBM Plex Sans',sans-serif; font-size:0.85rem; line-height:1.55; max-width:88%; }
-.msg--user { align-self:flex-end; background:#C2461F; color:#fff; padding:8px 12px; border-radius:12px 12px 2px 12px; }
-.msg--bot { align-self:flex-start; background:rgba(255,255,255,0.07); color:#E4ECF3; padding:8px 12px; border-radius:12px 12px 12px 2px; }
-.msg--typing { color:#7a9ab5; font-style:italic; }
-#chat-footer { padding:10px 12px; border-top:1px solid rgba(255,255,255,0.08); display:flex; gap:8px; }
-#chat-input {
-  flex:1; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12);
-  border-radius:4px; color:#E4ECF3; font-family:'IBM Plex Sans',sans-serif;
-  font-size:0.85rem; padding:8px 10px; outline:none;
-}
-#chat-input::placeholder { color:#4a6a85; }
-#chat-input:focus { border-color:#C2461F; }
-#chat-send {
-  background:#C2461F; border:none; color:#fff; font-family:'IBM Plex Sans',sans-serif;
-  font-size:0.82rem; font-weight:600; padding:8px 14px; border-radius:4px; cursor:pointer;
-}
-#chat-send:hover { background:#a83b1a; }
-#chat-send:disabled { opacity:0.5; cursor:not-allowed; }
-</style>
-
-<style>@media (max-width: 900px) { .site-header.nav-open .site-nav__list a.is-active { color: var(--ink); } .hero__copy { min-width: 0; } .hero__role { max-width: 100%; } .hero__actions, #chatbots-panel { position: static !important; display: flex !important; flex-direction: row !important; flex-wrap: wrap; gap: 10px !important; width: auto !important; max-width: 460px !important; margin-top: 16px !important; } .hero__actions .cb-heading, #chatbots-panel .cb-heading { flex: 0 0 100%; margin: 0 0 2px; } .hero__actions > a, .hero__actions > button { flex: 1 1 140px; width: auto !important; } #chatbots-panel > a { flex: 1 1 140px; } } @media (max-width: 760px) { .site-header .wrap { gap: 10px; } .brand { font-size: 17px; min-width: 0; } .brand small { font-size: 11.5px; white-space: normal; line-height: 1.3; } .site-nav { margin-left: 0; } .nav-toggle { margin-left: auto; flex: none; } .services .eyebrow, .work .eyebrow { font-size: 15px !important; white-space: normal; } .yt-btn { max-width: 100%; white-space: normal; } }</style>
-
-<div id="chat-bubble">
-  <div id="chat-box">
-    <div id="chat-head">
-      <div>
-        <span>Ask about Affan</span>
-        <small>AI assistant · usually instant</small>
-      </div>
-      <button id="chat-close" aria-label="Close chat">×</button>
-    </div>
-    <div id="chat-msgs">
-      <div class="msg msg--bot">Hi! Ask me anything about Affan's work, projects, or how to get in touch.</div>
-    </div>
-    <div id="chat-footer">
-      <input id="chat-input" type="text" placeholder="Your question..." maxlength="300" autocomplete="off">
-      <button id="chat-send">Send</button>
-    </div>
+<!-- One window plays every demo video -->
+<dialog class="video-dialog" id="videoDialog" aria-labelledby="videoTitle">
+  <div class="video-dialog__head">
+    <h2 id="videoTitle">Demo video</h2>
+    <button type="button" class="video-dialog__close" id="videoClose" aria-label="Close video">&times;</button>
   </div>
+  <div class="video-dialog__frame">
+    <video id="dialogVideo" controls playsinline preload="none"></video>
+    <p class="video-msg" role="status"></p>
+  </div>
+</dialog>
 
-  <button id="chat-toggle" aria-label="Open chat assistant">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="5" y="7" width="14" height="10" rx="2" fill="white"/>
-      <line x1="12" y1="4" x2="12" y2="7" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
-      <circle cx="12" cy="3.2" r="1.5" fill="white"/>
-      <circle cx="9" cy="11" r="1.5" fill="#C2461F"/>
-      <circle cx="15" cy="11" r="1.5" fill="#C2461F"/>
-      <rect x="8.5" y="13.5" width="7" height="1.5" rx="0.75" fill="#C2461F"/>
-      <rect x="2.5" y="9.5" width="2.5" height="4" rx="1" fill="white"/>
-      <rect x="19" y="9.5" width="2.5" height="4" rx="1" fill="white"/>
-    </svg>
-    <span class="ct-label">Talk with me </span>
-  </button>
-</div>
-
-<script>
-(function(){
-  const toggle = document.getElementById('chat-toggle');
-  const box    = document.getElementById('chat-box');
-  const close  = document.getElementById('chat-close');
-  const msgs   = document.getElementById('chat-msgs');
-  const input  = document.getElementById('chat-input');
-  const send   = document.getElementById('chat-send');
-
-  toggle.addEventListener('click', () => box.classList.toggle('open'));
-  close.addEventListener('click',  () => box.classList.remove('open'));
-
-  function addMsg(text, type) {
-    const d = document.createElement('div');
-    d.className = 'msg msg--' + type;
-    d.textContent = text;
-    msgs.appendChild(d);
-    msgs.scrollTop = msgs.scrollHeight;
-    return d;
-  }
-
-  async function sendMsg() {
-    const text = input.value.trim();
-    if (!text) return;
-    input.value = '';
-    send.disabled = true;
-    addMsg(text, 'user');
-    const typing = addMsg('Typing…', 'bot msg--typing');
-    try {
-      const res  = await fetch('/.netlify/functions/chat', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: text }),
-      });
-      const data = await res.json();
-      typing.remove();
-      addMsg(data.reply || data.error || 'Something went wrong.', 'bot');
-    } catch(e) {
-      typing.remove();
-      addMsg('Network error. Please email affan@affankhan.net for assistance.', 'bot');
-    }
-    send.disabled = false;
-    input.focus();
-  }
-
-  send.addEventListener('click', sendMsg);
-  input.addEventListener('keydown', e => { if (e.key === 'Enter') sendMsg(); });
-})();
-</script>
-<script>
-window.addEventListener('scroll', function(){
-  /* Automations and Live Chats now sit on the second screen, so they no longer hide on scroll */
-});
-</script>
-<style>
-#cursor-dot, #cursor-ring { display: none !important; }
-#cursor-dot {
-  position: fixed; width: 8px; height: 8px; background: #00bfff;
-  border-radius: 50%; pointer-events: none; z-index: 99999;
-  transform: translate(-50%,-50%);
-  box-shadow: 0 0 10px #00bfff, 0 0 20px #00bfff;
-}
-#cursor-ring {
-  position: fixed; width: 36px; height: 36px;
-  border: 2px solid #00bfff; border-radius: 50%;
-  pointer-events: none; z-index: 99998;
-  transform: translate(-50%,-50%);
-  box-shadow: 0 0 12px #00bfff;
-  transition: transform 0.12s ease, width 0.2s, height 0.2s;
-}
-</style>
-<script>
-const dot = document.getElementById('cursor-dot');
-const ring = document.getElementById('cursor-ring');
-document.addEventListener('mousemove', e => {
-  dot.style.left = e.clientX + 'px';
-  dot.style.top = e.clientY + 'px';
-  ring.style.left = e.clientX + 'px';
-  ring.style.top = e.clientY + 'px';
-});
-</script>
-<style>
-#cursor-ring.hover {
-  width: 64px; height: 64px;
-  background: rgba(0,191,255,0.15);
-  box-shadow: 0 0 25px #00bfff, 0 0 50px #00bfff;
-}
-#cursor-dot.hover { transform: translate(-50%,-50%) scale(1.8); }
-a:hover, button:hover, .cb-btn:hover, .btn:hover, #chat-bubble:hover {
-  box-shadow: none;
-  transition: box-shadow 0.25s ease;
-}
-</style>
-<script>
-document.addEventListener('mouseover', e => {
-  const on = e.target.closest('a, button, .cb-btn, .btn, #chat-bubble');
-  document.getElementById('cursor-ring').classList.toggle('hover', !!on);
-  document.getElementById('cursor-dot').classList.toggle('hover', !!on);
-});
-</script>
-<style>
-@media (hover: none), (max-width: 760px) {
-  #cursor-dot, #cursor-ring { display: none !important; }
-  * { cursor: auto !important; }
-}
-</style>
-<style>
-  /* Lock YouTube button + stats at same horizontal position, any zoom */
-  @media (min-width: 761px) {
-    .about__body {
-      display: flex !important;
-      flex-direction: column !important;
-      height: 100% !important;
-    }
-    .about__stats {
-      margin-top: auto !important;
-      margin-bottom: 0 !important;
-    }
-  }
-  @media (max-width: 760px) {
-    .about__body { display: block !important; height: auto !important; }
-    .about__stats { margin-top: 32px !important; margin-bottom: 0 !important; }
-  }
-</style><style>
-  /* Lock YouTube button + stats numbers at same horizontal line, any zoom */
-  @media (min-width: 761px) {
-    .about__body {
-      display: flex !important;
-      flex-direction: column !important;
-      height: 100% !important;
-    }
-    .about__stats {
-      margin-top: auto !important;
-      margin-bottom: 0 !important;
-      padding-top: 18px !important;
-      padding-bottom: 0 !important;
-      border-bottom: none !important;
-    }
-    .about__photo-col {
-      padding-bottom: 8px !important;
-    }
-  }
-  @media (max-width: 760px) {
-    .about__body { display: block !important; height: auto !important; }
-    .about__stats { margin-top: 32px !important; margin-bottom: 0 !important; padding-bottom: 18px !important; }
-  }
-</style><style>
-  /* Keep header readable at ALL scroll positions */
-  .site-header {
-    background: rgba(12, 32, 54, 0.92) !important;
-    backdrop-filter: blur(12px) !important;
-    -webkit-backdrop-filter: blur(12px) !important;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
-    transition: background 0.2s ease !important;
-  }
-</style>
-<style>
-  /* Mobile: stack services vertically instead of forcing 2 columns */
-  @media (max-width: 760px) {
-    .sheets {
-      grid-template-columns: 1fr !important;
-      max-width: 420px !important;
-      gap: 20px !important;
-      padding: 0 16px !important;
-    }
-    .sheet {
-      padding: 28px 22px !important;
-    }
-    .sheet h3 {
-      font-size: 1.25rem !important;
-      line-height: 1.3 !important;
-    }
-    .sheet__no {
-      font-size: 13px !important;
-    }
-    .sheet__bullets li {
-      font-size: 14.5px !important;
-      padding: 10px 0 10px 26px !important;
-    }
-  }
-</style><style>
-  /* Hero: reduce top gap by 30% + lock right panels at headline level */
-  @media (min-width: 761px) {
-    .hero {
-      padding-top: 100px !important;
-      padding-bottom: 60px !important;
-    }
-    .hero__actions {
-      top: 110px !important;
-    }
-    #chatbots-panel {
-      top: 310px !important;
-    }
-  }
-</style><style>
-  /* Automations panel: tighter heading + button spacing */
-  @media (min-width: 761px) {
-    .hero__actions {
-      gap: 8px !important;
-    }
-    .hero__actions .cb-heading {
-      margin-bottom: -4px !important;
-    }
-    /* Live Chats: increase WhatsApp AI button height by 20% */
-    #chatbots-panel a[href^="https://wa.me/"] {
-      height: 44.3px !important;
-    }
-  }
-</style><style>
-  @media (min-width: 761px) {
-    /* Reduce gap between Automations and Live Chats panels by 80% */
-        #chatbots-panel {
-      top: 290px !important;
-    }
-    .site-header .wrap {
-      max-width: none !important;
-      margin: 0 !important;
-      margin-left: 99px !important;
-      padding: 0 28px 0 0 !important;
-    }
-  }
-</style><style>
-  @media (min-width: 761px) {
-    /* Reduce gap between "LIVE CHATS" heading and CNC AI button by 50% */
-    #chatbots-panel .cb-heading {
-      margin-bottom: -5px !important;
-    }
-    /* Reduce CNC AI + Fitness AI button heights by 20% */
-    #chatbots-panel .cb-btn {
-      height: 25px !important;
-    }
-  }
-</style></body>
+<script src="site.js" defer></script>
+</body>
 </html>

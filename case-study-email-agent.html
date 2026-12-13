@@ -1,226 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0XQG3HQ46S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0XQG3HQ46S');
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Email Automation Agent — Case Study — Affan Ahmed Khan</title>
-<meta name="description" content="How the Email Automation Agent works: a Gmail agent that classifies mail, drafts replies with an LLM, and holds everything for human approval before it sends.">
+<title>Email Automation Agent | Case study | Affan Ahmed Khan</title>
+<meta name="description" content="A Gmail agent that classifies mail, drafts replies with an LLM and holds every draft for human approval before it sends. Built and tested by Affan Ahmed Khan.">
+<meta name="author" content="Affan Ahmed Khan">
+<meta name="theme-color" content="#0C2036">
+<link rel="canonical" href="https://affankhan.net/case-study-email-agent.html">
 
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Affan Ahmed Khan">
+<meta property="og:title" content="Email Automation Agent | Case study | Affan Ahmed Khan">
+<meta property="og:description" content="A Gmail agent that classifies mail, drafts replies with an LLM and holds every draft for human approval before it sends. Built and tested by Affan Ahmed Khan.">
+<meta property="og:url" content="https://affankhan.net/case-study-email-agent.html">
+<meta property="og:image" content="https://affankhan.net/og-affan.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Affan Ahmed Khan, AI engineer: assistants for calls, WhatsApp, website chat and email">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Email Automation Agent | Case study | Affan Ahmed Khan">
+<meta name="twitter:description" content="A Gmail agent that classifies mail, drafts replies with an LLM and holds every draft for human approval before it sends. Built and tested by Affan Ahmed Khan.">
+<meta name="twitter:image" content="https://affankhan.net/og-affan.jpg">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
-
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230C2036'/><circle cx='16' cy='16' r='9' fill='none' stroke='%23C2461F' stroke-width='2'/><line x1='16' y1='3' x2='16' y2='9' stroke='%23E4ECF3' stroke-width='2'/><line x1='16' y1='23' x2='16' y2='29' stroke='%23E4ECF3' stroke-width='2'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Caladea:wght@700&amp;family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-header" id="siteHeader">
+<!-- Icons, drawn once and used everywhere with <use> -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1.1-4.2A7.5 7.5 0 1 1 20 12.5z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M8 7.5h8M8 11h6"/></g></symbol>
+  <symbol id="i-test" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6.5L4.8 18.3A1.8 1.8 0 0 0 6.4 21h11.2a1.8 1.8 0 0 0 1.6-2.7L14 9.5V3"/><path d="M7.5 15h9"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v2.5"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9L12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v5c1.6 1.6 3.4 2.5 5.5 2.5s3.9-.9 5.5-2.5v-5M21.5 9v5"/></g></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></g></symbol>
+  <symbol id="i-sheet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></g></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></symbol>
+  <symbol id="i-li" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+  <symbol id="i-upwork" viewBox="0 0 24 24"><path fill="currentColor" d="M18.56 13.16c-1.1 0-2.13-.47-3.07-1.23l.23-1.08.01-.04c.2-1.14.85-3.06 2.83-3.06a2.7 2.7 0 0 1 0 5.41zm0-8.14c-2.54 0-4.5 1.65-5.3 4.37-1.22-1.84-2.15-4.04-2.69-5.9H7.83v7.11a2.55 2.55 0 0 1-5.1 0V3.49H0v7.11a5.29 5.29 0 0 0 10.56 0v-1.19c.53 1.11 1.18 2.23 1.98 3.22l-1.68 7.88h2.8l1.21-5.71c1.06.68 2.29 1.11 3.69 1.11 3 0 5.44-2.45 5.44-5.45a5.45 5.45 0 0 0-5.44-5.44z"/></symbol>
+  <symbol id="i-fiverr" viewBox="-1 5 26 14"><path fill="currentColor" d="M23 15.59a1 1 0 1 0 0-1.99 1 1 0 0 0 0 1.99zm-1-3.71h-.85c-.55 0-.84.41-.84 1.1v2.46H19.7v-3.56h-.68c-.55 0-.84.41-.84 1.1v2.46h-1.61v-4.87h1.61v.74c.26-.58.63-.74 1.16-.74h1.97v.74c.27-.58.63-.74 1.17-.74H23v1.31zm-6.79 1.5h-3.36c.09.55.43.86 1.01.86.43 0 .73-.17.83-.49l1.42.4c-.35.85-1.22 1.37-2.25 1.37-1.75 0-2.55-1.36-2.55-2.52 0-1.14.7-2.5 2.45-2.5 1.86 0 2.47 1.38 2.47 2.4 0 .23-.01.37-.02.48zm-1.56-.94c-.04-.42-.34-.81-.89-.81-.51 0-.81.22-.91.81h1.8zm-7.14 3h1.42l1.77-4.87h-1.62l-.86 2.84-.88-2.84H5.72l1.79 4.87zm-6.6 0h1.6v-3.56h1.52v3.56h1.6v-4.87H2.51v-.3c0-.33.24-.54.61-.54h.92V8.41h-1.2c-1.16 0-1.94.71-1.94 1.76v.4H0v1.31h.91v3.56z"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></symbol>
+</svg>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8.5 7H17v8.5"/></symbol>
+</svg>
+
+<header class="site-header site-header--solid" id="siteHeader">
   <div class="wrap">
-    <a class="brand" href="index.html">
-      <svg class="brand__mark" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="15" cy="15" r="9.5" stroke-width="1.6"/>
-        <line x1="15" y1="1.5" x2="15" y2="7.5" stroke-width="1.6"/>
-        <line x1="15" y1="22.5" x2="15" y2="28.5" stroke-width="1.6"/>
-        <line x1="1.5" y1="15" x2="7.5" y2="15" stroke-width="1.6"/>
-        <line x1="22.5" y1="15" x2="28.5" y2="15" stroke-width="1.6"/>
-        <circle cx="15" cy="15" r="2" fill="currentColor" stroke="none"/>
-      </svg>
-      <span>
-        Affan Ahmed Khan
-        <small>AI Engineer</small>
-      </span>
+    <a class="brand" href="index.html" aria-label="Affan Ahmed Khan, AI engineer, home">
+      <span class="brand__mark" aria-hidden="true">A<img src="affan-photo.jpg" alt="" width="44" height="44" onerror="this.remove()"></span>
+      <span class="brand__text"><span class="brand__name">Affan Ahmed Khan</span><span class="brand__role">MS in AI</span></span>
     </a>
-
-    <nav class="site-nav" aria-label="Primary">
-      <ul class="site-nav__list">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="index.html#work">Work</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-      </ul>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu"><span></span></button>
+    <nav class="nav" id="siteNav" aria-label="Main">
+      <ul class="nav__list"><li><a href="index.html#about">About</a></li><li><a href="index.html#channels">Channels</a></li><li><a href="index.html#demos">Demos</a></li><li><a href="index.html#work">Work</a></li><li><a href="index.html#faq">FAQ</a></li></ul>
+      <div class="nav__end">
+        <a class="btn btn--primary btn--small" href="index.html#contact" data-track="nav_contact">Contact</a>
+      </div>
     </nav>
-
-    <span class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span>Available for freelance work</span>
-
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteHeader">
-      <span></span><span></span><span></span>
-    </button>
   </div>
 </header>
 
 <main id="main">
-
-  <!-- ===================== CASE HERO ===================== -->
-  <section class="hero case-hero" id="top">
-        <div class="wrap case-hero__grid">
-          <div class="case-hero__text">
-      <a class="case-back" href="index.html#work">&larr; All work</a>
-      <p class="eyebrow hero__eyebrow">Case study &middot; AI systems &middot; 01</p>
-      <h1 class="hero__name">Email Automation Agent</h1>
-      <p class="hero__role">Reads the inbox, drafts the reply, and waits for a human to say go.</p>
-      <p class="hero__lede">A production-shaped Gmail agent: it classifies incoming mail, drafts a reply with an LLM, and holds everything in a review queue — nothing sends until a person approves it. Built with cost tracking, retry logic, and a Streamlit review dashboard, not left as a notebook demo.</p>
-
-      <div class="case-meta">
-        <span class="project__status project__status--live">Built &amp; tested</span>
-        <p class="case-meta__stack"><strong>Stack:</strong> LangGraph &middot; Groq &middot; Gmail API &middot; SQLAlchemy &middot; Streamlit</p>
-      </div>
-
-      <div class="hero__actions">
-        <a class="btn btn--solid" href="mailto:affanned399@gmail.com">Start a project</a>
-        <a class="btn btn--ghost" href="#proof">See the architecture</a>
-      </div>
-          </div>
-      <div class="case-hero__img">
-        <img src="best_automation_prj_Pic.png" alt="Email Automation Agent screenshot" class="case-hero__photo">
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== PROOF / ARCHITECTURE ===================== -->
-  <section class="proof" id="proof">
+  <section class="cs-hero on-dark">
     <div class="wrap">
-      <div class="section-head">
-        <h2>The pipeline, not a promise</h2>
-        <p class="eyebrow">How it works</p>
-      </div>
-
-      
-      </div>
-            <div class="diagram-scroll">
-        <img src="piplin_prj.jpg" alt="Email agent pipeline" class="pipeline-img">
-      </div>
+      <a class="back-link" href="index.html#work">&larr; Back to all work</a>
+      <p class="eyebrow">Case study &middot; AI systems</p>
+      <h1>Email Automation Agent</h1>
+      <p class="cs-hero__lead">A Gmail agent that reads incoming mail, classifies it, drafts replies with an LLM, and holds every draft for human approval. Nothing leaves this agent without a person seeing it first.</p>
+      <dl class="cs-meta"><div><dt>Status</dt><dd>Built and tested</dd></div><div><dt>Role</dt><dd>Design and engineering</dd></div><div><dt>Channel</dt><dd>Gmail</dd></div><div><dt>Stack</dt><dd>LangGraph, Groq, Gmail API</dd></div></dl>
+      <div class="btn-row"><a class="btn btn--primary" href="https://wa.me/923242639275" target="_blank" rel="noopener" data-track="email_case_start">Start a project</a><a class="btn btn--ghost" href="#pipeline">See how it works</a></div>
     </div>
   </section>
 
-  <!-- ===================== STEP BY STEP ===================== -->
-  <section class="services">
+  <section class="section section--pale" aria-label="Screenshots">
+    <div class="wrap cs-figures">
+        <figure class="cs-figure"><img src="best_automation_prj_Pic.png" alt="The Email Automation Agent's review dashboard" loading="lazy" decoding="async"><figcaption>The review dashboard</figcaption></figure>
+        <figure class="cs-figure"><img src="piplin_prj.jpg" alt="Diagram of the email agent's pipeline, from ingest to send" loading="lazy" decoding="async"><figcaption>The pipeline, from ingest to send</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section" id="pipeline" aria-labelledby="pipeline-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Step by step</h2>
-        <p class="eyebrow">Five stages, one gate</p>
-      </div>
-      <div class="pipeline-steps">
-        <article class="pstep">
-          <p class="pstep__no">01 / 05</p>
-          <h3>Ingest</h3>
-          <p>New mail lands in the Gmail inbox through the Gmail API. The agent picks it up on its next run and starts a trace for that thread.</p>
-        </article>
-        <article class="pstep">
-          <p class="pstep__no">02 / 05</p>
-          <h3>Classify</h3>
-          <p>An LLM call over Groq reads the thread and tags intent and category, so routine mail and edge cases get handled differently downstream.</p>
-        </article>
-        <article class="pstep">
-          <p class="pstep__no">03 / 05</p>
-          <h3>Draft</h3>
-          <p>A second LLM call writes a reply grounded in the thread. Every call here is wrapped in retry logic with exponential backoff.</p>
-        </article>
-        <article class="pstep">
-          <p class="pstep__no">04 / 05</p>
-          <h3>Approve</h3>
-          <p>The draft lands in a Streamlit review queue. A person approves, edits, or rejects it — rejected drafts go back for a rewrite.</p>
-        </article>
-        <article class="pstep">
-          <p class="pstep__no">05 / 05</p>
-          <h3>Send &amp; log</h3>
-          <p>Approved replies go out through the Gmail API. Every stage — classify, draft, approve, send — is logged with its cost and latency.</p>
-        </article>
-      </div>
+      <p class="eyebrow">How it works</p>
+      <h2 class="section-title serif" id="pipeline-title" style="margin-top:14px">Five stages, one gate</h2>
+      <p class="section-sub">The gate is stage four: a person signs off on every reply before it is sent.</p>
+      <ol class="pipeline">
+        <li><span class="four__n">01 / 05</span><h3>Ingest</h3><p>The Gmail API pulls new mail on the agent's next run and starts a trace for each thread.</p></li>
+        <li><span class="four__n">02 / 05</span><h3>Classify</h3><p>An LLM call on Groq tags each email's intent and category.</p></li>
+        <li><span class="four__n">03 / 05</span><h3>Draft</h3><p>A second LLM call writes a reply grounded in the thread, with retry logic and exponential backoff.</p></li>
+        <li><span class="four__n">04 / 05</span><h3>Approve</h3><p>Every draft waits in a Streamlit review queue. A person approves, edits or rejects it. Rejected drafts go back for a rewrite.</p></li>
+        <li><span class="four__n">05 / 05</span><h3>Send and log</h3><p>Approved replies go out through the Gmail API. Each stage is logged with its cost and latency.</p></li>
+      </ol>
     </div>
   </section>
 
-  <!-- ===================== GUARDRAILS ===================== -->
-  <section class="about">
+  <section class="section section--pale" aria-labelledby="why-title">
     <div class="wrap">
-      <h2>Why the gate matters</h2>
-      <div class="about__body">
-        <p>Production discipline matters more here than a clever demo. An agent that drafts a wrong reply and sends it anyway is worse than one that never shipped — so <strong>nothing leaves this agent without a person seeing it first</strong>.</p>
-        <p>Every LLM call carries a typed output schema, retry logic, and cost tracking. A failed or low-confidence call holds the message for review instead of silently dropping it or guessing at an answer.</p>
-        <p>The review queue isn't a bolt-on afterthought — it's the one step every message has to pass through, logged and timestamped like everything else in the run.</p>
-      </div>
+      <h2 class="section-title" id="why-title">Built so a bad reply never reaches a customer</h2>
+      <ul class="reasons"><li><h3>Typed output</h3><p>Every LLM call returns a typed output schema, so a malformed answer is caught instead of sent.</p></li><li><h3>Held, not guessed</h3><p>Failed or low-confidence calls are held for review rather than dropped or guessed at. Retry logic and cost tracking run on every call.</p></li><li><h3>A logged review queue</h3><p>The review queue is mandatory, logged and timestamped, so you can see who approved what and when.</p></li></ul>
     </div>
   </section>
 
-  <!-- ===================== STACK ===================== -->
-  <section class="case-stack">
+  <section class="section" aria-labelledby="stack-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Built with</h2>
-        <p class="eyebrow">Tech used on this project</p>
-      </div>
-      <div class="tag-list">
-        <span>Python</span><span>LangGraph</span><span>Groq API</span><span>Gmail API</span>
-        <span>Pydantic</span><span>SQLAlchemy</span><span>Streamlit</span><span>OAuth2</span>
-      </div>
+      <p class="eyebrow">Built with</p>
+      <h2 class="section-title" id="stack-title" style="margin-top:14px">Tech used on this project</h2>
+      <ul class="stack"><li>Python</li><li>LangGraph</li><li>Groq API</li><li>Gmail API</li><li>Pydantic</li><li>SQLAlchemy</li><li>Streamlit</li><li>OAuth2</li></ul>
     </div>
   </section>
 
-  <!-- ===================== CLOSING CTA ===================== -->
-  <section class="contact">
-    <div class="wrap">
-      <div class="contact__intro">
-        <h2>Want something like this in your inbox?</h2>
-        <p>Open to freelance and contract work on agentic AI systems — email automation, WhatsApp and commerce agents, or something custom. If you can describe the problem, I can tell you honestly whether it's a good fit.</p>
-        <div class="contact__actions">
-          <a class="btn btn--solid" href="mailto:affanned399@gmail.com">Email me</a>
-          
-          <a class="btn btn--ghost" href="https://wa.me/923242639275" target="_blank" rel="noopener">
-            <svg class="btn__icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <circle cx="12" cy="12" r="11" fill="#25D366"/>
-            <rect x="5" y="6" width="14" height="10" rx="4" stroke="#fff" stroke-width="1.5" fill="none"/>
-            <polygon points="9,16 9,19.5 12.5,16" fill="#fff"/>
-            <circle cx="8.5" cy="11" r="1" fill="#fff"/>
-            <circle cx="12" cy="11" r="1" fill="#fff"/>
-            <circle cx="15.5" cy="11" r="1" fill="#fff"/>
-            </svg>
-          WhatsApp
-          </a>
-
-
-
-
-        </div>
-        <div class="contact__links">
-          <a href="index.html#work">&larr; Back to all work</a>
-        </div>
+  <section class="cta" id="contact" aria-labelledby="contact-title">
+    <div class="wrap cta__grid">
+      <div>
+        <h2 id="contact-title">Want something like this in your inbox?</h2>
+        <p>Send me one real customer message. I'll show you how the reply would look, and if it's not a good fit, I'll tell you.</p>
       </div>
-
-      <dl class="title-block">
-        <div class="title-block__cell">
-          <dt>Project</dt>
-          <dd>Email Automation Agent</dd>
-        </div>
-        <div class="title-block__cell">
-          <dt>Status</dt>
-          <dd>Built &amp; tested</dd>
-        </div>
-        <div class="title-block__cell">
-          <dt>Role</dt>
-          <dd>Design &amp; engineering</dd>
-        </div>
-        <div class="title-block__cell">
-          <dt>Contact</dt>
-          <dd>affanned399@gmail.com</dd>
-        </div>
-      </dl>
+      <div class="cta__buttons">
+        <a class="btn btn--navy" href="https://wa.me/923242639275" target="_blank" rel="noopener" data-track="email_case_whatsapp"><svg class="i" aria-hidden="true"><use href="#i-wa"></use></svg> Message me on WhatsApp</a>
+        <a class="btn btn--line-white" href="mailto:affan@affankhan.net" data-track="email_case_email"><svg class="i" aria-hidden="true"><use href="#i-mail"></use></svg> affan@affankhan.net</a>
+      </div>
     </div>
   </section>
-
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; <span id="year">2026</span> Affan Ahmed Khan.</p>
-    <p>Built with an agentic AI stack, by hand.</p>
+    <div class="footer__top">
+      <div>
+        <a class="brand" href="index.html" aria-label="Affan Ahmed Khan, home">
+          <span class="brand__mark" aria-hidden="true">A<img src="affan-photo.jpg" alt="" width="44" height="44" onerror="this.remove()"></span>
+          <span class="brand__text"><span class="brand__name">Affan Ahmed Khan</span><span class="brand__role">MS in AI &middot; AI engineer</span></span>
+        </a>
+        <p class="footer__meta">Affan Ahmed Khan &middot; MS in AI, NED University &middot; Karachi</p>
+      </div>
+      <nav class="footer__links" aria-label="Profiles"><a href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener">Fiverr</a><a href="https://www.upwork.com/freelancers/~0129cefe25dc1be5de" target="_blank" rel="noopener">Upwork</a><a href="https://www.linkedin.com/in/affan-ahmed-mech22-ai-26-ned/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Affandatasci" target="_blank" rel="noopener">GitHub</a><a href="https://www.youtube.com/@Affan_Agentic_AI" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/affanned1999/" target="_blank" rel="noopener">Instagram</a><a href="Affan_Ahmed_Khan_Resume.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; (PDF)</a></nav>
+    </div>
+    <p class="footer__bottom">&copy; <span id="year">2026</span> Affan Ahmed Khan. Available for freelance work.</p>
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script src="site.js" defer></script>
 </body>
 </html>
-
-
-
