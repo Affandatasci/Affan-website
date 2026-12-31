@@ -95,20 +95,29 @@
 <!-- ===== Navbar (matches 2nd design) ===== -->
 <header class="hv2-header">
   <div class="hv2-header__inner">
-    <a class="hv2-brand" href="#top" aria-label="affankhan.net home">
-      <svg class="hv2-brand__mark" viewBox="0 0 36 28" aria-hidden="true">
+    <a class="hv2-brand" href="#top" aria-label="Affan Ahmed Khan — MS in AI, AI Security Engineer">
+      <svg class="hv2-brand__mark" viewBox="0 0 40 40" width="38" height="38" aria-hidden="true">
         <defs>
-          <linearGradient id="hv2-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#FF9A52" />
-            <stop offset="100%" stop-color="#F25A1D" />
+          <linearGradient id="hv2-ring-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#4ea8cc" />
+            <stop offset="100%" stop-color="#6aa3b5" />
+          </linearGradient>
+          <linearGradient id="hv2-ring-orange" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ee7536" />
+            <stop offset="100%" stop-color="#f28444" />
           </linearGradient>
         </defs>
-        <path d="M13 4 C7 4 2 10 2 17 C2 22 6 25 10.5 25 C15 25 17 20 18 14 C19 8 17 4 13 4 Z" fill="url(#hv2-logo-grad)" />
-        <circle cx="24" cy="19.5" r="5" fill="url(#hv2-logo-grad)" />
+        <circle cx="20" cy="20" r="16.5" fill="#3a434c" />
+        <path d="M20 36.5A16.5 16.5 0 0 1 20 3.5" fill="none" stroke="url(#hv2-ring-cyan)" stroke-width="3.2" stroke-linecap="butt" />
+        <path d="M20 3.5A16.5 16.5 0 0 1 20 36.5" fill="none" stroke="url(#hv2-ring-orange)" stroke-width="3.2" stroke-linecap="butt" />
+        <circle cx="20" cy="20" r="14.7" fill="none" stroke="#18222e" stroke-width="1" />
+        <path fill="#f7fafd" fill-rule="evenodd" d="M18.2 10.8H21.8L28.5 28.5H25.2L23.6 24.4H16.4L14.8 28.5H11.5L18.2 10.8ZM20 14.8L17.4 21.6H22.6L20 14.8Z" />
       </svg>
-      <span>affankhan.net</span>
+      <span class="hv2-brand__text">
+        <span class="hv2-brand__name">Affan Ahmed Khan</span>
+        <span class="hv2-brand__sub">MS in AI &middot; AI Security Engineer</span>
+      </span>
     </a>
-
     <button class="hv2-toggle" id="hv2-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="hv2-nav">
       <span></span><span></span><span></span>
     </button>
@@ -117,219 +126,262 @@
       <a href="#about">About</a>
       <a href="#channels">Channels</a>
       <a href="#demos">Demos</a>
+      <a href="#engineering">Security &amp; Evals</a>
       <a href="#work">Work</a>
       <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact" class="hv2-nav-cta">Book / Demo</a>
     </nav>
   </div>
 </header>
 
-<!-- ===== Unified Dark Grid Hero (matches 2nd design) ===== -->
+<main id="main">
+  <!-- ===== PAGE 1: WORKFLOW AUTOMATION HERO (COMPACT FOR 110% ZOOM) ===== -->
 <section class="hv2-hero" id="top">
   <div class="hv2-hero__inner">
+    <h1 class="hv2-title">Secure AI Systems Engineered for Real Work</h1>
 
-    <!-- Left column -->
-    <div class="hv2-left">
-      <p class="hv2-eyebrow">For businesses that run on calls &amp; messages</p>
+    <p class="hv2-subtitle">AI receptionists and document assistants that answer customers, book appointments, and search your files&mdash;without guessing or overspending.</p>
 
-      <h1 class="hv2-title">AI assistants for calls, WhatsApp, website chat and email</h1>
+    <ul class="hv2-pills">
+      <li>Agentic Workflows</li>
+      <li>Voice &amp; Chat</li>
+      <li>Human-in-the-Loop</li>
+      <li>Hard Spend Caps</li>
+    </ul>
 
-      <p class="hv2-subtitle">One assistant running 24/7 using only your business&#8217;s own info.</p>
+    <div class="hv2-actions">
+      <a href="#demos" class="hv2-btn hv2-btn--primary">Try a Live Demo</a>
+      <a href="#work" class="hv2-btn hv2-btn--ghost">View Case Studies</a>
     </div>
 
-    <!-- Right column -->
-    <div class="hv2-right">
-      <h2 class="hv2-right__title">
-        Not a Cheap AI Chatbot.<br />
-        <span class="hv2-accent">5 Defense Layers</span> with Advanced AI Security
-      </h2>
+    <p class="hv2-proof">
+      <span class="hv2-proof__star"></span> 74/75 source-backed (RAG) &middot; 1,500+ CI tests &middot; 1,220 red-team tests
+    </p>
 
-      <div class="hv2-cards">
+    <!-- Review Summary Cards -->
+    <div class="hv2-rev" aria-label="Fiverr review summary">
+      <p class="hv2-rev__label">Review Summary</p>
+      <div class="hv2-rev__grid">
+        <a href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener" class="hv2-rev__card">
+          <span class="hv2-rev__country">
+            <svg class="hv2-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#012169"/><path d="M0 0l24 16M24 0L0 16" stroke="#fff" stroke-width="3.2"/><path d="M0 0l24 16M24 0L0 16" stroke="#C8102E" stroke-width="1.6"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="5"/><path d="M12 0v16M0 8h24" stroke="#C8102E" stroke-width="3"/></svg>
+            United Kingdom
+          </span>
+          <span class="hv2-rev__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span class="hv2-rev__src"><i></i> Fiverr</span>
+        </a>
+        <a href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener" class="hv2-rev__card">
+          <span class="hv2-rev__country">
+            <svg class="hv2-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#012169"/><path d="M0 0l12 8M12 0L0 8" stroke="#fff" stroke-width="1.8"/><path d="M0 0l12 8M12 0L0 8" stroke="#C8102E" stroke-width="0.9"/><path d="M6 0v8M0 4h12" stroke="#fff" stroke-width="2.6"/><path d="M6 0v8M0 4h12" stroke="#C8102E" stroke-width="1.4"/><circle cx="18" cy="4.5" r="1" fill="#fff"/><circle cx="20.5" cy="7.5" r="0.9" fill="#fff"/><circle cx="17.5" cy="11" r="1" fill="#fff"/><circle cx="6" cy="12" r="1.4" fill="#fff"/></svg>
+            Australia
+          </span>
+          <span class="hv2-rev__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span class="hv2-rev__src"><i></i> Fiverr</span>
+        </a>
+        <a href="https://www.fiverr.com/affan_ahmed144" target="_blank" rel="noopener" class="hv2-rev__card">
+          <span class="hv2-rev__country">
+            <svg class="hv2-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="5.33" fill="#000"/><rect y="5.33" width="24" height="5.34" fill="#fff"/><rect y="10.67" width="24" height="5.33" fill="#007A3D"/><polygon points="0,0 11,8 0,16" fill="#CE1126"/><circle cx="4" cy="8" r="1.15" fill="#fff"/></svg>
+            Jordan
+          </span>
+          <span class="hv2-rev__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span class="hv2-rev__src"><i></i> Fiverr</span>
+        </a>
+      </div>
+    </div>
 
-        <!-- Card 1: Advanced RAG -->
-        <article class="hv2-card">
-          <div class="hv2-card__body">
+    <!-- Credentials & Profiles Strip -->
+    <ul class="hv2-creds">
+      <li>
+        <a href="ned-ms-ai-result.png" target="_blank" rel="noopener" title="View official NED University MS in AI Fall 2026 result notification">
+          <span class="hv2-cred-badge hv2-cred-badge--ned" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-cap"></use></svg></span>
+          <span>NED University (MS in AI) &#8599;</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/Affandatasci" target="_blank" rel="noopener">
+          <svg class="hv2-cred-gh" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gh"></use></svg>
+          <span>GitHub</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/affan-ahmed-mech22-ai-26-ned/" target="_blank" rel="noopener">
+          <svg class="hv2-cred-li" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-li"></use></svg>
+          <span>LinkedIn</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.upwork.com/freelancers/~0129cefe25dc1be5de" target="_blank" rel="noopener">
+          <span class="hv2-cred-badge hv2-cred-badge--up" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-upwork"></use></svg></span>
+          <span>Upwork</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== PAGE 2: DETAILED ARCHITECTURE, SECURITY & EVALS ===== -->
+<!-- ===== PAGE 2: COMPACT 2x2 ARCHITECTURE, SECURITY, EVALS & AUTOMATION ===== -->
+<section class="hv2-arch" id="engineering" aria-labelledby="arch-title">
+  <div class="hv2-arch__inner">
+
+    <div class="hv2-arch__head">
+   
+      <h2 class="hv2-arch__title" id="arch-title"><span class="hv2-accent">Beyond Basic AI bots. Verified Evals &amp; Hardened AI Security</span></h2>
+
+      <p class="hv2-arch__sub">How every assistant stays grounded in your records, blocks attacks, and gets measured before launch.</p>
+    </div>
+
+<ul class="hv2-metrics">
+      <li><strong>74 / 75</strong><span>source-backed answers <small>(RAG eval)</small></span></li>
+      <li><strong>1,500+</strong><span>automated CI tests <small>(pytest)</small></span></li>
+      <li><strong>1,220</strong><span>red-team tests <small>(0 critical leaks)</small></span></li>
+    </ul>
+
+    <div class="hv2-arch__cards">
+
+      <!-- Box 1 (Top-Left · Cyan Shade): Advanced RAG & Retrieval -->
+      <article class="hv2-dcard hv2-dcard--cyan">
+        <div class="hv2-dcard__top">
+          <div>
             <h3>
               <svg viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="6" cy="6" r="2" />
-                <circle cx="18" cy="6" r="2" />
-                <circle cx="12" cy="12" r="2.2" />
-                <circle cx="6" cy="18" r="2" />
-                <circle cx="18" cy="18" r="2" />
+                <circle cx="6" cy="6" r="2" /><circle cx="18" cy="6" r="2" />
+                <circle cx="12" cy="12" r="2.2" /><circle cx="6" cy="18" r="2" /><circle cx="18" cy="18" r="2" />
                 <path d="M7.6 7.4l2.9 3.1M16.4 7.4l-2.9 3.1M7.6 16.6l2.9-3.1M16.4 16.6l-2.9-3.1" />
               </svg>
-              <span>Advanced RAG</span>
+              <span>Advanced RAG &amp; Retrieval</span>
             </h3>
-            <ul class="hv2-tags">
-              <li>Hybrid RRF</li>
-              <li>pgvector</li>
-              <li>Exact Citations</li>
-            </ul>
+            <p class="hv2-dcard__lead">Citation-backed answers grounded only in your data.</p>
           </div>
+          <svg class="hv2-dcard__mini" viewBox="0 0 64 42" aria-hidden="true">
+            <g stroke="#5eb7dc" stroke-opacity="0.7" stroke-width="1.3">
+              <line x1="8" y1="21" x2="22" y2="8" /><line x1="8" y1="21" x2="22" y2="34" />
+              <line x1="22" y1="8" x2="42" y2="10" /><line x1="22" y1="34" x2="42" y2="32" />
+              <line x1="22" y1="8" x2="32" y2="21" /><line x1="22" y1="34" x2="32" y2="21" />
+              <line x1="32" y1="21" x2="55" y2="21" /><line x1="42" y1="10" x2="55" y2="21" />
+              <line x1="42" y1="32" x2="55" y2="21" />
+            </g>
+            <g fill="#12263c" stroke="#62c4eb" stroke-width="1.6">
+              <circle cx="8" cy="21" r="2.6" /><circle cx="22" cy="8" r="2.6" />
+              <circle cx="22" cy="34" r="2.6" /><circle cx="42" cy="10" r="2.6" />
+              <circle cx="42" cy="32" r="2.6" /><circle cx="55" cy="21" r="3" />
+              <circle cx="32" cy="21" r="4.4" fill="#183a58" stroke-width="2" />
+            </g>
+          </svg>
+        </div>
 
-          <div class="hv2-card__art" aria-hidden="true">
-            <svg viewBox="0 0 180 120">
-              <defs>
-                <filter id="hv2-glow-rag" x="-50%" y="-50%" width="200%" height="200%">
-                  <feGaussianBlur stdDeviation="3.5" result="blur" />
-                  <feMerge>
-                    <feMergeNode in="blur" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-              </defs>
-              <!-- Slate base mesh -->
-              <g stroke="#4E6D92" stroke-opacity="0.72" stroke-width="1.35" fill="none">
-                <line x1="26" y1="60" x2="58" y2="24" />
-                <line x1="26" y1="60" x2="58" y2="96" />
-                <line x1="58" y1="24" x2="118" y2="22" />
-                <line x1="58" y1="96" x2="118" y2="98" />
-                <line x1="118" y1="22" x2="156" y2="58" />
-                <line x1="118" y1="98" x2="156" y2="58" />
-                <line x1="58" y1="24" x2="92" y2="58" />
-                <line x1="58" y1="96" x2="92" y2="58" />
-                <line x1="26" y1="60" x2="92" y2="58" />
-                <line x1="118" y1="22" x2="118" y2="98" />
-              </g>
-              <!-- Glowing orange active paths -->
-              <g stroke="#FF7A2F" stroke-width="1.8" fill="none" filter="url(#hv2-glow-rag)">
-                <line x1="68" y1="40" x2="92" y2="58" />
-                <line x1="92" y1="58" x2="124" y2="42" />
-                <line x1="92" y1="58" x2="92" y2="86" />
-                <line x1="92" y1="58" x2="156" y2="58" />
-                <line x1="68" y1="40" x2="124" y2="42" />
-                <line x1="124" y1="42" x2="156" y2="58" />
-                <line x1="92" y1="86" x2="156" y2="58" />
-              </g>
-              <!-- Outer cool nodes -->
-              <g fill="#0E1C31" stroke="#6283AA" stroke-width="1.8">
-                <circle cx="26" cy="60" r="5" />
-                <circle cx="58" cy="24" r="5.5" />
-                <circle cx="58" cy="96" r="5.5" />
-                <circle cx="118" cy="22" r="5" />
-                <circle cx="118" cy="98" r="5.5" />
-              </g>
-              <!-- Glowing orange hub nodes -->
-              <g fill="#121E30" stroke="#FF8238" stroke-width="2.2" filter="url(#hv2-glow-rag)">
-                <circle cx="68" cy="40" r="4.5" />
-                <circle cx="124" cy="42" r="5.5" />
-                <circle cx="92" cy="86" r="4.5" />
-                <circle cx="156" cy="58" r="6" />
-                <circle cx="92" cy="58" r="10.5" fill="#2A1D21" stroke-width="2.5" />
-              </g>
-            </svg>
-          </div>
-        </article>
+        <ul class="hv2-tags">
+          <li>Hybrid RRF (k=60)</li><li>HNSW &amp; GIN</li><li>Qdrant &amp; pgvector</li>
+          <li>Metadata Filtering</li><li>Query Rewriting</li><li>Exact Citations</li>
+        </ul>
+      </article>
 
-        <!-- Card 2: AI Security -->
-        <article class="hv2-card">
-          <div class="hv2-card__body">
+      <!-- Box 2 (Top-Right · Orange Shade): AI Security & Defense-in-Depth -->
+      <article class="hv2-dcard hv2-dcard--orange">
+        <div class="hv2-dcard__top">
+          <div>
             <h3>
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M12 3l7 3v5c0 4.5-3 8.2-7 9.8-4-1.6-7-5.3-7-9.8V6l7-3z" />
                 <path d="M9.5 12l1.8 1.8L15 10" />
               </svg>
-              <span>AI Security</span>
+              <span>AI Security &amp; Defense-in-Depth</span>
             </h3>
-            <ul class="hv2-tags">
-              <li>OWASP LLM Top 10</li>
-              <li>RBAC</li>
-              <li>Injection &amp; PII Guard</li>
-            </ul>
+            <p class="hv2-dcard__lead">Blocks prompt injections, fake actions &amp; cross-tenant leaks.</p>
           </div>
+          <svg class="hv2-dcard__mini" viewBox="0 0 64 42" aria-hidden="true">
+            <path d="M32 3L49 9C49 23 44 33 32 39C20 33 15 23 15 9Z" fill="rgba(255,122,47,0.12)" stroke="#ff8238" stroke-width="1.7" />
+            <path d="M32 8L43 12C43 22 39.5 29 32 33.5C24.5 29 21 22 21 12Z" fill="rgba(18,28,44,0.8)" stroke="#ffaa70" stroke-width="1.3" />
+          </svg>
+        </div>
 
-          <div class="hv2-card__art" aria-hidden="true">
-            <svg viewBox="0 0 180 120">
-              <defs>
-                <filter id="hv2-glow-sec" x="-50%" y="-50%" width="200%" height="200%">
-                  <feGaussianBlur stdDeviation="3.5" result="blur" />
-                  <feMerge>
-                    <feMergeNode in="blur" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-                <linearGradient id="hv2-shield-fill" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#354A66" stop-opacity="0.65" />
-                  <stop offset="100%" stop-color="#111C2D" stop-opacity="0.85" />
-                </linearGradient>
-              </defs>
-              <!-- Outer cool shield -->
-              <path d="M94 8 L142 25 C142 66 129 93 94 112 C59 93 46 66 46 25 Z"
-                fill="url(#hv2-shield-fill)" stroke="#5C799B" stroke-width="1.8" />
-              <!-- Glowing middle orange shield -->
-              <path d="M94 17 L133 31 C133 64 122 86 94 103 C66 86 55 64 55 31 Z"
-                fill="rgba(255,122,47,0.08)" stroke="#FF7E33" stroke-width="2.2" filter="url(#hv2-glow-sec)" />
-              <!-- Inner metallic + orange ring -->
-              <path d="M94 28 L122 38 C122 62 114 79 94 92 C74 79 66 62 66 38 Z"
-                fill="rgba(14,25,43,0.75)" stroke="#FF9B5C" stroke-width="1.6" />
-              <!-- Subtle center bevel crease -->
-              <line x1="94" y1="28" x2="94" y2="92" stroke="#8FA8C6" stroke-opacity="0.28" stroke-width="1.2" />
-            </svg>
-          </div>
-        </article>
+        <div class="hv2-dflow">
+          <div class="hv2-dflow__step"><b>1. Input</b><span>Sanity</span></div><i>&rarr;</i>
+          <div class="hv2-dflow__step"><b>2. RBAC</b><span>IDOR</span></div><i>&rarr;</i>
+          <div class="hv2-dflow__step"><b>3. Scan</b><span>Inject</span></div><i>&rarr;</i>
+          <div class="hv2-dflow__step"><b>4. Rules</b><span>Gates</span></div><i>&rarr;</i>
+          <div class="hv2-dflow__step"><b>5. Output</b><span>Caps</span></div>
+        </div>
 
-        <!-- Card 3: AI Evaluation -->
-        <article class="hv2-card">
-          <div class="hv2-card__body">
+        <ul class="hv2-tags">
+          <li>OWASP LLM:2026</li><li>MITRE ATLAS</li><li>NIST AI 600-1</li>
+          <li>Indirect Injection</li><li>Presidio PII</li><li>wa_id / IDOR</li>
+        </ul>
+      </article>
+
+      <!-- Box 3 (Bottom-Left · Amber Shade): AI Evaluation & Red-Teaming -->
+      <article class="hv2-dcard hv2-dcard--amber">
+        <div class="hv2-dcard__top">
+          <div>
             <h3>
               <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M4 5v14h16" />
-                <path d="M7.5 14.5l3.5-3.5 3 2.5 5-5.5" />
-                <path d="M16.5 8H19v2.5" />
+                <path d="M4 5v14h16" /><path d="M7.5 14.5l3.5-3.5 3 2.5 5-5.5" /><path d="M16.5 8H19v2.5" />
               </svg>
-              <span>AI Evaluation</span>
+              <span>AI Evaluation &amp; Red-Teaming</span>
             </h3>
-            <ul class="hv2-tags">
-              <li>DeepEval</li>
-              <li>RAGAS</li>
-              <li>Red-Teaming</li>
-            </ul>
+            <p class="hv2-dcard__lead">Quantified accuracy, false positives &amp; cost before launch.</p>
           </div>
+          <svg class="hv2-dcard__mini" viewBox="0 0 64 42" aria-hidden="true">
+            <line x1="6" y1="36" x2="58" y2="36" stroke="#6c87a8" stroke-width="1.1" />
+            <rect x="9" y="27" width="6" height="9" rx="1" fill="rgba(255,152,66,0.28)" stroke="#ff9a44" stroke-width="1.2" />
+            <rect x="20" y="22" width="6" height="14" rx="1" fill="rgba(100,136,180,0.3)" stroke="#7fa2cb" stroke-width="1.2" />
+            <rect x="31" y="18" width="6" height="18" rx="1" fill="rgba(255,152,66,0.28)" stroke="#ff9a44" stroke-width="1.2" />
+            <rect x="42" y="13" width="6" height="23" rx="1" fill="rgba(100,136,180,0.3)" stroke="#7fa2cb" stroke-width="1.2" />
+            <polyline points="8,24 23,18 34,15 45,11 55,6" fill="none" stroke="#ff9d4a" stroke-width="1.7" stroke-linecap="round" />
+          </svg>
+        </div>
 
-          <div class="hv2-card__art" aria-hidden="true">
-            <svg viewBox="0 0 180 120">
-              <defs>
-                <filter id="hv2-glow-eval" x="-50%" y="-50%" width="200%" height="200%">
-                  <feGaussianBlur stdDeviation="3" result="blur" />
-                  <feMerge>
-                    <feMergeNode in="blur" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-              </defs>
-              <!-- Baseline -->
-              <line x1="16" y1="103" x2="164" y2="103" stroke="#5E7A9C" stroke-opacity="0.55" stroke-width="1.2" />
-              <!-- Cool bars -->
-              <g fill="rgba(76, 107, 146, 0.25)" stroke="#5D7EA4" stroke-width="1.4">
-                <rect x="46" y="70" width="12" height="33" rx="2" />
-                <rect x="94" y="68" width="12" height="35" rx="2" />
-                <rect x="142" y="42" width="12" height="61" rx="2" />
-              </g>
-              <!-- Glowing orange bars -->
-              <g fill="rgba(255, 122, 47, 0.22)" stroke="#FF8238" stroke-width="1.6" filter="url(#hv2-glow-eval)">
-                <rect x="22" y="88" width="12" height="15" rx="2" />
-                <rect x="70" y="58" width="12" height="45" rx="2" />
-                <rect x="118" y="52" width="12" height="51" rx="2" />
-              </g>
-              <!-- Ascending trend line -->
-              <polyline points="24,80 52,63 76,47 100,52 124,35 154,17"
-                fill="none" stroke="#FF8A42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#hv2-glow-eval)" />
-              <polygon points="159,14 149,15 154,22" fill="#FF8A42" filter="url(#hv2-glow-eval)" />
-              <!-- Hollow trend dots -->
-              <g fill="#121E30" stroke="#FFA266" stroke-width="2" filter="url(#hv2-glow-eval)">
-                <circle cx="24" cy="80" r="3.4" />
-                <circle cx="52" cy="63" r="3.4" />
-                <circle cx="76" cy="47" r="3.4" />
-                <circle cx="100" cy="52" r="3.4" />
-                <circle cx="124" cy="35" r="3.4" />
-              </g>
-            </svg>
+        <ul class="hv2-tags">
+          <li>DeepEval G-Eval</li><li>RAGAS</li><li>nDCG &amp; MRR</li>
+          <li>Cohen&#8217;s Kappa</li><li>PyRIT &amp; Garak</li><li>ASR &amp; FPR</li><li>Cost Ledger</li>
+        </ul>
+      </article>
+
+      <!-- Box 4 (Bottom-Right · Teal-Cyan Shade): Agentic Workflows & Reliability -->
+      <article class="hv2-dcard hv2-dcard--teal">
+        <div class="hv2-dcard__top">
+          <div>
+            <h3>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="6" height="6" rx="1.5" />
+                <rect x="15" y="4" width="6" height="6" rx="1.5" />
+                <rect x="9" y="14" width="6" height="6" rx="1.5" />
+                <path d="M9 7h6M6 10v2.5c0 1.1.9 2 2 2h1M18 10v2.5c0 1.1-.9 2-2 2h-1" />
+              </svg>
+              <span>Agentic Workflows &amp; Reliability</span>
+            </h3>
+            <p class="hv2-dcard__lead">Deterministic tool routing with human sign-off &amp; spend caps.</p>
           </div>
-        </article>
+          <svg class="hv2-dcard__mini" viewBox="0 0 64 42" aria-hidden="true">
+            <rect x="6" y="7" width="16" height="10" rx="2.5" fill="rgba(63,180,210,0.18)" stroke="#50c2de" stroke-width="1.4" />
+            <rect x="42" y="7" width="16" height="10" rx="2.5" fill="rgba(63,180,210,0.18)" stroke="#50c2de" stroke-width="1.4" />
+            <rect x="24" y="25" width="16" height="10" rx="2.5" fill="rgba(255,126,51,0.18)" stroke="#ff8a42" stroke-width="1.4" />
+            <path d="M22 12h20M14 17v13h10M50 17v13H40" fill="none" stroke="#75c7dd" stroke-width="1.3" />
+          </svg>
+        </div>
 
-      </div>
+        <ul class="hv2-tags">
+          <li>LangGraph</li><li>HITL Gates</li><li>Pydantic</li>
+          <li>FastMCP</li><li>Hard Spend Caps</li><li>Voice &amp; WhatsApp</li>
+        </ul>
+      </article>
+
     </div>
 
+    <div class="hv2-arch__foot">
+      <a href="#work" class="hv2-arch__link">Browse selected projects &rarr;</a>
+      <a href="https://github.com/Affandatasci/filings-analyst" target="_blank" rel="noopener" class="hv2-arch__link">Inspect Filings Analyst on GitHub &#8599;</a>
+    </div>
+
+  </div>
+
+  <div class="hv2-stack-bar">
+    <div class="hv2-stack-bar__inner">
+      <span class="hv2-stack-bar__label">BUILT WITH</span>
+      <span class="hv2-stack-bar__items">
+        Python &middot; Flask &middot; LangGraph &middot; Claude &middot; Groq Whisper &middot; Qdrant &middot; Supabase &middot; PyRIT &middot; Garak &middot; DeepEval &middot; RAGAS &middot; LangSmith &middot; GitHub Actions
+      </span>
+    </div>
   </div>
 </section>
 
@@ -673,5 +725,852 @@
 </dialog>
 
 <script src="site.js" defer></script>
+<!-- ===== HERO V4 PATCH (CLEAN PAGE 1 + DETAILED PAGE 2) ===== -->
+<style>
+  html,
+  body {
+    margin: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  section[id] {
+    scroll-margin-top: 64px;
+  }
+
+  .hv2-header,
+  .hv2-header *,
+  .hv2-hero,
+  .hv2-hero *,
+  .hv2-arch,
+  .hv2-arch * {
+    box-sizing: border-box;
+  }
+
+/* 1. Sticky Single Header (compact for 110% zoom) */
+  .hv2-header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+    background: rgba(9, 18, 32, 0.96) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(98, 131, 170, 0.18) !important;
+    padding: 8px 24px !important;
+    min-height: 0 !important;
+  }
+  .hv2-header__inner {
+    width: 100% !important;
+    max-width: 1280px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 1rem !important;
+  }
+  .hv2-brand {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.62rem !important;
+    white-space: nowrap !important;
+    text-decoration: none !important;
+    line-height: 1.15 !important;
+  }
+  .hv2-brand__mark {
+    width: 36px !important;
+    height: 36px !important;
+    flex-shrink: 0 !important;
+    display: block !important;
+  }
+  .hv2-brand__text {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1px !important;
+  }
+  .hv2-brand__name {
+    font-size: 1.02rem !important;
+    font-weight: 700 !important;
+    color: #f4f8fc !important;
+    letter-spacing: -0.015em !important;
+  }
+  .hv2-brand__sub {
+    font-size: 0.67rem !important;
+    font-weight: 500 !important;
+    color: #93a7c2 !important;
+    letter-spacing: 0.01em !important;
+  }
+  .hv2-toggle {
+    display: none;
+    background: none;
+    border: 1px solid rgba(120, 150, 190, 0.35);
+    border-radius: 7px;
+    padding: 0.4rem 0.46rem;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .hv2-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: #e6eef8;
+    border-radius: 2px;
+  }
+  .hv2-nav {
+    display: flex !important;
+    align-items: center !important;
+    gap: 1.15rem !important;
+    margin-left: auto !important;
+  }
+  .hv2-nav a {
+    color: #d4e0ef;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .hv2-nav a:hover {
+    color: #ffffff;
+  }
+  .hv2-nav-cta {
+    background: linear-gradient(135deg, #ff7e33 0%, #f25a1d 100%) !important;
+    color: #0b1422 !important;
+    font-weight: 700 !important;
+    font-size: 0.82rem !important;
+    padding: 6px 14px !important;
+    border-radius: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .hv2-nav-cta:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+
+  /* 2. Shared Dark Grid Backdrop */
+  .hv2-hero,
+  .hv2-arch {
+    margin: 0 !important;
+    color: #eef4fb !important;
+    background-color: #091220 !important;
+    background-image:
+      linear-gradient(rgba(100, 130, 170, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(100, 130, 170, 0.06) 1px, transparent 1px) !important;
+    background-size: 42px 42px !important;
+  }
+
+/* 3. Page 1 — Balanced Hero with extra breathing room between lines */
+  .hv2-hero {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: min(calc(100vh - 52px), 600px) !important;
+    padding: 18px 20px 16px !important;
+    background-image:
+      radial-gradient(ellipse 60% 55% at 50% 40%, rgba(255, 122, 47, 0.09), transparent 70%),
+      radial-gradient(ellipse 70% 55% at 50% 10%, rgba(45, 95, 160, 0.16), transparent 72%),
+      linear-gradient(rgba(100, 130, 170, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(100, 130, 170, 0.06) 1px, transparent 1px) !important;
+    background-size: auto, auto, 42px 42px, 42px 42px !important;
+  }
+  .hv2-hero__inner {
+    width: 100% !important;
+    max-width: 960px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 0 !important;
+    row-gap: 0 !important;
+  }
+  .hv2-title {
+    margin: 0 0 12px !important;
+    padding: 0 !important;
+    font-family: "Inter", system-ui, sans-serif !important;
+    font-size: clamp(1.85rem, 3.1vw, 2.55rem) !important;
+    font-weight: 800 !important;
+    line-height: 1.08 !important;
+    letter-spacing: -0.03em !important;
+    color: #f7fafd !important;
+    max-width: 940px !important;
+    text-wrap: balance;
+  }
+  .hv2-subtitle {
+    margin: 0 0 24px !important;
+    padding: 0 !important;
+    font-size: clamp(0.88rem, 1.12vw, 0.96rem) !important;
+    line-height: 1.52 !important;
+    color: #b5c4d8 !important;
+    max-width: 68ch !important;
+  }
+  .hv2-pills {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 0 24px !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 8px !important;
+  }
+  .hv2-pills li {
+    margin: 0 !important;
+    font-size: 0.76rem !important;
+    font-weight: 500 !important;
+    line-height: 1.15 !important;
+    color: #d6e2f0 !important;
+    background: rgba(22, 36, 58, 0.85) !important;
+    border: 1px solid rgba(110, 145, 190, 0.36) !important;
+    padding: 5px 12px !important;
+    border-radius: 999px !important;
+  }
+  .hv2-actions {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    margin: 0 0 22px !important;
+    padding: 0 !important;
+  }
+  .hv2-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 9px 22px !important;
+    border-radius: 8px !important;
+    font-size: 0.88rem !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    text-decoration: none !important;
+    transition: transform 0.15s ease, filter 0.15s ease, border-color 0.15s ease;
+  }
+  .hv2-btn--primary {
+    background: linear-gradient(135deg, #ff7e33 0%, #f25a1d 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 22px rgba(242, 90, 29, 0.3) !important;
+  }
+  .hv2-btn--primary:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+  .hv2-btn--ghost {
+    background: rgba(17, 28, 45, 0.72) !important;
+    color: #e6eef8 !important;
+    border: 1px solid rgba(125, 155, 195, 0.44) !important;
+  }
+  .hv2-btn--ghost:hover {
+    border-color: rgba(255, 130, 56, 0.75) !important;
+    background: rgba(24, 38, 60, 0.9) !important;
+  }
+  .hv2-proof {
+    margin: 0 0 26px !important;
+    padding: 0 !important;
+    font-size: 0.78rem !important;
+    color: #9cb0cb !important;
+    line-height: 1.35 !important;
+  }
+  .hv2-proof__star {
+    color: #ff914d !important;
+    font-weight: 700 !important;
+  }
+
+  /* 3b. Review Summary Mini Cards */
+  .hv2-rev {
+    width: 100% !important;
+    max-width: 680px !important;
+    margin: 0 auto 16px !important;
+    padding: 18px 0 0 !important;
+    border-top: 1px solid rgba(110, 145, 190, 0.2) !important;
+  }
+  .hv2-rev__label {
+    margin: 0 0 8px !important;
+    padding: 0 !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.1em !important;
+    color: #8fa3bd !important;
+    text-transform: uppercase !important;
+    text-align: center !important;
+  }
+  .hv2-rev__grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    max-width: 560px !important;
+    margin: 0 auto !important;
+  }
+  .hv2-rev__card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 3px !important;
+    padding: 8px 12px !important;
+    background: rgba(20, 31, 50, 0.85) !important;
+    border: 1px solid rgba(110, 140, 180, 0.26) !important;
+    border-radius: 9px !important;
+    text-decoration: none !important;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .hv2-rev__card:hover {
+    border-color: rgba(255, 130, 56, 0.65) !important;
+    transform: translateY(-2px);
+  }
+  .hv2-rev__country {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #e6eef8 !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+  }
+  .hv2-flag {
+    width: 17px !important;
+    height: 11px !important;
+    border-radius: 2px !important;
+    flex-shrink: 0 !important;
+  }
+  .hv2-rev__stars {
+    color: #ff9a3c !important;
+    font-size: 12px !important;
+    line-height: 1.15 !important;
+    letter-spacing: 1px !important;
+  }
+  .hv2-rev__src {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    font-size: 11px !important;
+    color: #93a6c0 !important;
+    line-height: 1.15 !important;
+  }
+  .hv2-rev__src i {
+    width: 8px !important;
+    height: 8px !important;
+    border-radius: 50% !important;
+    background: #1dbf73 !important;
+    display: inline-block !important;
+  }
+
+  /* 3c. Credentials & Profiles Strip */
+  .hv2-creds {
+    list-style: none !important;
+    width: 100% !important;
+    max-width: 680px !important;
+    margin: 0 auto !important;
+    padding: 12px 0 0 !important;
+    border-top: 1px solid rgba(110, 145, 190, 0.16) !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px 22px !important;
+  }
+  .hv2-creds li,
+  .hv2-creds a {
+    margin: 0 !important;
+    padding: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    color: #a4b6ce !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+  }
+  .hv2-creds a:hover {
+    color: #ffffff !important;
+  }
+  .hv2-cred-badge {
+    width: 18px !important;
+    height: 18px !important;
+    border-radius: 50% !important;
+    display: inline-grid !important;
+    place-items: center !important;
+    flex-shrink: 0 !important;
+  }
+  .hv2-cred-badge svg {
+    width: 11px !important;
+    height: 11px !important;
+  }
+  .hv2-cred-badge--ned {
+    background: rgba(148, 163, 184, 0.18) !important;
+    border: 1px solid rgba(148, 163, 184, 0.45) !important;
+    color: #dce7f5 !important;
+  }
+  .hv2-cred-gh {
+    width: 16px !important;
+    height: 16px !important;
+    color: #d6e2f0 !important;
+    flex-shrink: 0 !important;
+  }
+  .hv2-cred-li {
+    width: 15px !important;
+    height: 15px !important;
+    color: #38bdf8 !important;
+    flex-shrink: 0 !important;
+  }
+  .hv2-cred-badge--up {
+    background: #14a800 !important;
+    color: #ffffff !important;
+  }
+
+  @media (max-width: 540px) {
+    .hv2-rev__grid {
+      grid-template-columns: 1fr !important;
+    }
+    .hv2-rev__card {
+      align-items: center !important;
+    }
+  }
+
+/* 4. Page 2 — Compact 2x2 Shaded Grid (smaller height & width, visible contrast) */
+  .hv2-arch {
+    display: flex !important;
+    flex-direction: column !important;
+    border-top: 1px solid rgba(112, 152, 204, 0.28) !important;
+    padding: 0 !important;
+    background-image:
+      radial-gradient(ellipse 48% 45% at 22% 35%, rgba(56, 156, 204, 0.08), transparent 70%),
+      radial-gradient(ellipse 48% 45% at 78% 35%, rgba(242, 114, 42, 0.07), transparent 70%),
+      linear-gradient(rgba(100, 130, 170, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(100, 130, 170, 0.055) 1px, transparent 1px) !important;
+    background-size: auto, auto, 42px 42px, 42px 42px !important;
+  }
+  .hv2-arch__inner {
+    width: 100%;
+    max-width: 1010px;
+    margin: 0 auto;
+    padding: 26px 20px 18px;
+  }
+  .hv2-arch__head {
+    max-width: 680px;
+    margin: 0 auto 26px;
+    text-align: center;
+  }
+  .hv2-arch__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.44rem;
+    border: 1px solid rgba(255, 126, 51, 0.48);
+    background: rgba(255, 126, 51, 0.11);
+    color: #f7c09c;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 0.64rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0 7px;
+  }
+  .hv2-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #ff7a2f;
+    box-shadow: 0 0 8px rgba(255, 122, 47, 0.9);
+  }
+  ..hv2-arch__title {
+    margin: 0 0 12px !important;
+    font-family: "Inter", system-ui, sans-serif !important;
+    font-size: clamp(1.38rem, 2.25vw, 1.85rem) !important;
+    font-weight: 800 !important;
+    line-height: 1.18 !important;
+    letter-spacing: -0.025em !important;
+    color: #f7fafd !important;
+  }
+  .hv2-accent {
+    color: #ff8a42 !important;
+  }
+  .hv2-arch__sub {
+    margin: 0 !important;
+    font-size: 0.85rem !important;
+    line-height: 1.5 !important;
+    color: #aec0d6 !important;
+  }
+
+  /* Compact elevated metrics row */
+  .hv2-metrics {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 auto 28px !important;
+    max-width: 680px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .hv2-metrics li {
+    background: linear-gradient(155deg, #182942 0%, #111f34 100%);
+    border: 1px solid rgba(114, 154, 206, 0.4);
+    border-radius: 9px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+  .hv2-metrics strong {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #ff914d;
+    line-height: 1.15;
+  }
+  .hv2-metrics span {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #e4edf8;
+    line-height: 1.35;
+  }
+  .hv2-metrics small {
+    font-size: 0.67rem;
+    font-weight: 400;
+    color: #9cb0cb;
+  }
+
+  /* 2x2 Square Grid (2 up, 2 down, wider spacing) */
+  .hv2-arch__cards {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 28px !important;
+    max-width: 680px !important;
+    margin: 0 auto !important;
+  }
+  .hv2-dcard {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    aspect-ratio: 5 / 4 !important;
+    padding: 14px 14px;
+    border-radius: 10px;
+    box-shadow:
+      0 10px 26px rgba(0, 0, 0, 0.42),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+  }
+  .hv2-dcard::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2.5px;
+    pointer-events: none;
+  }
+  .hv2-dcard:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      0 14px 30px rgba(0, 0, 0, 0.5),
+      inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  }
+
+  /* Distinct harmonious shades + clearly visible borders */
+  .hv2-dcard--cyan {
+    background: linear-gradient(150deg, #1b3a55 0%, #142740 48%, #101e33 100%) !important;
+    border: 1.5px solid rgba(82, 182, 224, 0.55) !important;
+  }
+  .hv2-dcard--cyan::before {
+    background: linear-gradient(90deg, #4ea8cc, rgba(78, 168, 204, 0.15));
+  }
+  .hv2-dcard--cyan:hover {
+    border-color: rgba(112, 206, 245, 0.85) !important;
+  }
+
+  .hv2-dcard--orange {
+    background: linear-gradient(150deg, #3b2626 0%, #1f2438 48%, #121d31 100%) !important;
+    border: 1.5px solid rgba(255, 130, 56, 0.55) !important;
+  }
+  .hv2-dcard--orange::before {
+    background: linear-gradient(90deg, #ff7e33, rgba(255, 126, 51, 0.15));
+  }
+  .hv2-dcard--orange:hover {
+    border-color: rgba(255, 160, 96, 0.88) !important;
+  }
+
+  .hv2-dcard--amber {
+    background: linear-gradient(150deg, #362924 0%, #1d2438 48%, #121d31 100%) !important;
+    border: 1.5px solid rgba(246, 162, 68, 0.52) !important;
+  }
+  .hv2-dcard--amber::before {
+    background: linear-gradient(90deg, #f59e42, rgba(245, 158, 66, 0.15));
+  }
+  .hv2-dcard--amber:hover {
+    border-color: rgba(255, 188, 102, 0.85) !important;
+  }
+
+  .hv2-dcard--teal {
+    background: linear-gradient(150deg, #17384d 0%, #14273e 48%, #101e33 100%) !important;
+    border: 1.5px solid rgba(72, 188, 214, 0.52) !important;
+  }
+  .hv2-dcard--teal::before {
+    background: linear-gradient(90deg, #42b8d6, rgba(66, 184, 214, 0.15));
+  }
+  .hv2-dcard--teal:hover {
+    border-color: rgba(102, 212, 236, 0.85) !important;
+  }
+
+  /* Compact card header + mini vector */
+  .hv2-dcard__top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .hv2-dcard h3 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 2px !important;
+    font-family: "Inter", system-ui, sans-serif !important;
+    font-size: 0.96rem !important;
+    font-weight: 700 !important;
+    color: #f6f9fd !important;
+    line-height: 1.2 !important;
+  }
+  .hv2-dcard h3 svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: #ff8e47;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+  }
+  .hv2-dcard--cyan h3 svg,
+  .hv2-dcard--teal h3 svg {
+    stroke: #66c4e8;
+  }
+  .hv2-dcard__lead {
+    margin: 0 !important;
+    font-size: 0.76rem !important;
+    color: #c2d2e5 !important;
+    line-height: 1.32 !important;
+  }
+  .hv2-dcard__mini {
+    flex: 0 0 50px;
+    width: 50px;
+    height: 34px;
+    display: block;
+    opacity: 0.95;
+  }
+
+  /* Compact bullets */
+  .hv2-dcard__points {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 0 9px !important;
+    display: grid;
+    gap: 4px;
+  }
+  .hv2-dcard__points li {
+    position: relative;
+    padding-left: 11px;
+    font-size: 0.75rem;
+    line-height: 1.38;
+    color: #bfd0e4;
+  }
+  .hv2-dcard__points li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.56em;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #ff8a42;
+  }
+  .hv2-dcard--cyan .hv2-dcard__points li::before,
+  .hv2-dcard--teal .hv2-dcard__points li::before {
+    background: #62c2e6;
+  }
+  .hv2-dcard__points strong {
+    color: #f2f6fb;
+    font-weight: 600;
+  }
+  .hv2-dcard__points code {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.87em;
+    color: #ffd6ba;
+    background: rgba(8, 15, 26, 0.52);
+    border: 1px solid rgba(255, 146, 82, 0.22);
+    padding: 0 4px;
+    border-radius: 3px;
+  }
+  .hv2-dcard--cyan .hv2-dcard__points code,
+  .hv2-dcard--teal .hv2-dcard__points code {
+    color: #bfeaff;
+    border-color: rgba(98, 194, 230, 0.25);
+  }
+
+  //* Compact single-row 5-step flow (sized for square card width) */
+  .hv2-dflow {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr auto 1fr;
+    align-items: center;
+    gap: 2px;
+    margin: 0 0 10px;
+  }
+  .hv2-dflow__step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: rgba(11, 19, 32, 0.72);
+    border: 1px solid rgba(255, 140, 72, 0.36);
+    border-radius: 5px;
+    padding: 4px 2px;
+    min-width: 0;
+  }
+  .hv2-dflow__step b {
+    font-size: 0.56rem;
+    font-weight: 700;
+    color: #f3f7fc;
+    white-space: nowrap;
+  }
+  .hv2-dflow__step span {
+    font-size: 0.54rem;
+    color: #aec0d6;
+    white-space: nowrap;
+  }
+  .hv2-dflow i {
+    font-style: normal;
+    color: #ff8e47;
+    font-size: 0.62rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  /* Tags seated crisply on top of shaded cards */
+  .hv2-tags {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 4px !important;
+  }
+  .hv2-tags li {
+    font-size: 0.64rem !important;
+    font-weight: 500 !important;
+    color: #dbe7f5 !important;
+    background: rgba(10, 18, 30, 0.68) !important;
+    border: 1px solid rgba(130, 168, 214, 0.38) !important;
+    padding: 2px 7px !important;
+    border-radius: 999px !important;
+    line-height: 1.25 !important;
+  }
+
+  /* Footer links + BUILT WITH bar */
+  .hv2-arch__foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+    margin-top: 18px;
+  }
+  .hv2-arch__link {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #ff9a5c;
+    text-decoration: none;
+  }
+  .hv2-arch__link:hover {
+    color: #ffc299;
+    text-decoration: underline;
+  }
+  .hv2-stack-bar {
+    width: 100%;
+    border-top: 1px solid rgba(112, 152, 204, 0.24);
+    background: rgba(6, 12, 22, 0.85);
+    padding: 8px 18px;
+  }
+  .hv2-stack-bar__inner {
+    max-width: 1010px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px 12px;
+    text-align: center;
+  }
+  .hv2-stack-bar__label {
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #ff8a42;
+    text-transform: uppercase;
+  }
+  .hv2-stack-bar__items {
+    font-size: 0.74rem;
+    color: #a4b8d1;
+  }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .hv2-toggle {
+      display: inline-flex;
+    }
+    .hv2-nav {
+      display: none !important;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: #091220;
+      border-bottom: 1px solid rgba(98, 131, 170, 0.24);
+      padding: 1rem 1.5rem 1.25rem;
+      flex-direction: column !important;
+      align-items: flex-start !important;
+      gap: 0.9rem !important;
+      margin-left: 0 !important;
+    }
+    .hv2-nav.is-open {
+      display: flex !important;
+    }
+    .hv2-nav-cta {
+      width: 100%;
+      text-align: center;
+    }
+    .hv2-metrics {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    }
+
+  @media (max-width: 680px) {
+    .hv2-arch__cards {
+      grid-template-columns: 1fr !important;
+      gap: 18px !important;
+    }
+    .hv2-dcard {
+      aspect-ratio: auto !important;
+    }
+  }
+
+  @media (max-width: 540px) {
+    .hv2-metrics {
+      grid-template-columns: 1fr;
+    }
+    .hv2-btn {
+      width: 100%;
+    }
+    .hv2-dflow {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 5px;
+    }
+    .hv2-dflow i {
+      display: none;
+    }
+    .hv2-dcard__mini {
+      display: none;
+    }
+  }
+</style>
+<!-- ===== END HERO V4 PATCH ===== -->
 </body>
 </html>
